@@ -1,0 +1,808 @@
+{
+  "icon" : {
+    "url" : "https://archive.org/apple-touch-icon.png"
+  },
+  "lists" : [
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "videos",
+      "opens" : {
+        "video" : {
+          "_0" : {
+            "episodes" : {
+              "step" : {
+                "_0" : "archiveEpisodes"
+              }
+            },
+            "seasons" : {
+              "step" : {
+                "_0" : "archiveSeason"
+              }
+            },
+            "series" : {
+              "never" : {
+
+              }
+            },
+            "streams" : "archiveStreams"
+          }
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/details",
+      "query" : {
+        "collection" : "{collection}"
+      },
+      "step" : "archiveVideos",
+      "style" : "tiles"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "tv",
+      "opens" : {
+        "video" : {
+          "_0" : {
+            "episodes" : {
+              "step" : {
+                "_0" : "archiveEpisodes"
+              }
+            },
+            "seasons" : {
+              "step" : {
+                "_0" : "archiveSeason"
+              }
+            },
+            "series" : {
+              "never" : {
+
+              }
+            },
+            "streams" : "archiveStreams"
+          }
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/details/classic_tv",
+      "query" : {
+
+      },
+      "step" : "archiveTV",
+      "style" : "tiles"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "videoSearch",
+      "opens" : {
+        "video" : {
+          "_0" : {
+            "episodes" : {
+              "step" : {
+                "_0" : "archiveEpisodes"
+              }
+            },
+            "seasons" : {
+              "step" : {
+                "_0" : "archiveSeason"
+              }
+            },
+            "series" : {
+              "never" : {
+
+              }
+            },
+            "streams" : "archiveStreams"
+          }
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/search",
+      "query" : {
+        "query" : "{query}"
+      },
+      "step" : "archiveVideoSearch",
+      "style" : "tiles"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "audio",
+      "opens" : {
+        "book" : {
+          "tracks" : "archiveTracks"
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/details",
+      "query" : {
+        "collection" : "{collection}"
+      },
+      "squarePictures" : true,
+      "step" : "archiveAudio",
+      "style" : "tiles"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "audioSearch",
+      "opens" : {
+        "book" : {
+          "tracks" : "archiveTracks"
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/search",
+      "query" : {
+        "query" : "{query}"
+      },
+      "squarePictures" : true,
+      "step" : "archiveAudioSearch",
+      "style" : "tiles"
+    }
+  ],
+  "menu" : [
+    {
+      "choices" : [
+        {
+          "arguments" : {
+            "collection" : "feature_films"
+          },
+          "icon" : "film",
+          "list" : "videos",
+          "title" : "Feature Films"
+        },
+        {
+          "arguments" : {
+            "collection" : "silent_films"
+          },
+          "icon" : "speaker.slash",
+          "list" : "videos",
+          "title" : "Silent Films"
+        },
+        {
+          "arguments" : {
+            "collection" : "SciFi_Horror"
+          },
+          "icon" : "moon.stars",
+          "list" : "videos",
+          "title" : "Sci-Fi & Horror"
+        },
+        {
+          "arguments" : {
+            "collection" : "animationandcartoons"
+          },
+          "icon" : "paintpalette",
+          "list" : "videos",
+          "title" : "Cartoons"
+        },
+        {
+          "arguments" : {
+            "collection" : "prelinger"
+          },
+          "icon" : "film.stack",
+          "list" : "videos",
+          "title" : "Ephemeral Films"
+        }
+      ],
+      "icon" : "film",
+      "title" : "Movies"
+    },
+    {
+      "choices" : [
+        {
+          "arguments" : {
+
+          },
+          "list" : "tv",
+          "title" : "Classic TV"
+        }
+      ],
+      "icon" : "tv",
+      "title" : "Classic TV"
+    },
+    {
+      "choices" : [
+        {
+          "arguments" : {
+            "collection" : "librivoxaudio"
+          },
+          "icon" : "book",
+          "list" : "audio",
+          "title" : "Audiobooks"
+        },
+        {
+          "arguments" : {
+            "collection" : "oldtimeradio"
+          },
+          "icon" : "radio",
+          "list" : "audio",
+          "title" : "Old Time Radio"
+        },
+        {
+          "arguments" : {
+            "collection" : "GratefulDead"
+          },
+          "icon" : "music.mic",
+          "list" : "audio",
+          "title" : "Grateful Dead"
+        }
+      ],
+      "icon" : "headphones",
+      "title" : "Audio"
+    },
+    {
+      "choices" : [
+        {
+          "arguments" : {
+
+          },
+          "icon" : "film",
+          "list" : "videoSearch",
+          "title" : "Videos"
+        },
+        {
+          "arguments" : {
+
+          },
+          "icon" : "headphones",
+          "list" : "audioSearch",
+          "title" : "Audio"
+        }
+      ],
+      "icon" : "magnifyingglass",
+      "title" : "Search"
+    }
+  ],
+  "name" : "Internet Archive",
+  "protection" : "none",
+  "publicArchive" : true,
+  "recipes" : [
+    {
+      "makes" : {
+        "items" : {
+          "description" : {
+            "html" : true,
+            "text" : "{description}"
+          },
+          "id" : "{identifier}",
+          "kind" : "movie",
+          "list" : [
+            "docs"
+          ],
+          "name" : "{title}",
+          "perPage" : 24,
+          "tags" : [
+            "{creator}",
+            "{year}"
+          ],
+          "thumb" : "https://archive.org/services/img/{identifier}",
+          "total" : "numFound"
+        }
+      },
+      "name" : "archiveVideos",
+      "read" : [
+        {
+          "page" : "https://archive.org/advancedsearch.php?q=collection%3A{collection}+AND+format%3A%28%22h.264%22+OR+%22h.264+IA%22+OR+%22512Kb+MPEG4%22%29+AND+-access-restricted-item%3Atrue&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=year&sort%5B%5D=downloads+desc&rows=24&page={page}&output=json"
+        },
+        {
+          "field" : "response"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "items" : {
+          "description" : {
+            "html" : true,
+            "text" : "{description}"
+          },
+          "id" : "{identifier}",
+          "kind" : "serie",
+          "list" : [
+            "docs"
+          ],
+          "name" : "{title}",
+          "perPage" : 24,
+          "tags" : [
+            "{creator}",
+            "{year}"
+          ],
+          "thumb" : "https://archive.org/services/img/{identifier}",
+          "total" : "numFound"
+        }
+      },
+      "name" : "archiveTV",
+      "read" : [
+        {
+          "page" : "https://archive.org/advancedsearch.php?q=collection%3Aclassic_tv+AND+format%3A%28%22h.264%22+OR+%22h.264+IA%22+OR+%22512Kb+MPEG4%22%29+AND+-access-restricted-item%3Atrue&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=year&sort%5B%5D=downloads+desc&rows=24&page={page}&output=json"
+        },
+        {
+          "field" : "response"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "items" : {
+          "description" : {
+            "html" : true,
+            "text" : "{description}"
+          },
+          "id" : "{identifier}",
+          "kind" : "movie",
+          "list" : [
+            "docs"
+          ],
+          "name" : "{title}",
+          "perPage" : 24,
+          "tags" : [
+            "{creator}",
+            "{year}"
+          ],
+          "thumb" : "https://archive.org/services/img/{identifier}",
+          "total" : "numFound"
+        }
+      },
+      "name" : "archiveVideoSearch",
+      "read" : [
+        {
+          "page" : "https://archive.org/advancedsearch.php?q={query}+AND+mediatype%3Amovies+AND+format%3A%28%22h.264%22+OR+%22h.264+IA%22+OR+%22512Kb+MPEG4%22%29+AND+-access-restricted-item%3Atrue&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=year&sort%5B%5D=downloads+desc&rows=24&page={page}&output=json"
+        },
+        {
+          "field" : "response"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "items" : {
+          "description" : {
+            "html" : true,
+            "text" : "{description}"
+          },
+          "id" : "{identifier}",
+          "kind" : "book",
+          "list" : [
+            "docs"
+          ],
+          "name" : "{title}",
+          "perPage" : 24,
+          "tags" : [
+            "{creator}",
+            "{year}"
+          ],
+          "thumb" : "https://archive.org/services/img/{identifier}",
+          "total" : "numFound"
+        }
+      },
+      "name" : "archiveAudio",
+      "read" : [
+        {
+          "page" : "https://archive.org/advancedsearch.php?q=collection%3A{collection}+AND+-access-restricted-item%3Atrue&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=year&sort%5B%5D=downloads+desc&rows=24&page={page}&output=json"
+        },
+        {
+          "field" : "response"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "items" : {
+          "description" : {
+            "html" : true,
+            "text" : "{description}"
+          },
+          "id" : "{identifier}",
+          "kind" : "book",
+          "list" : [
+            "docs"
+          ],
+          "name" : "{title}",
+          "perPage" : 24,
+          "tags" : [
+            "{creator}",
+            "{year}"
+          ],
+          "thumb" : "https://archive.org/services/img/{identifier}",
+          "total" : "numFound"
+        }
+      },
+      "name" : "archiveAudioSearch",
+      "read" : [
+        {
+          "page" : "https://archive.org/advancedsearch.php?q={query}+AND+mediatype%3Aaudio+AND+format%3A%22VBR+MP3%22+AND+-access-restricted-item%3Atrue&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=year&sort%5B%5D=downloads+desc&rows=24&page={page}&output=json"
+        },
+        {
+          "field" : "response"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "streams" : {
+          "from" : "https://archive.org/download/{item}/{name}",
+          "match" : "_(512kb)\\.mp4$|\\.mp4$"
+        }
+      },
+      "name" : "archiveStreams",
+      "read" : [
+        {
+          "page" : "https://archive.org/metadata/{item}"
+        },
+        {
+          "field" : "files"
+        },
+        {
+          "filter" : {
+            "field" : "format",
+            "is" : [
+              "h.264",
+              "h.264 IA",
+              "512Kb MPEG4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "seasons" : {
+          "id" : "{item}",
+          "name" : "{item}",
+          "orItself" : "Episodes"
+        }
+      },
+      "name" : "archiveSeason",
+      "read" : [
+        {
+          "itemMatch" : ".+"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "episodes" : {
+          "streams" : {
+            "from" : "https://archive.org/download/{item}/{name}",
+            "match" : "\\.mp4$"
+          },
+          "title" : {
+            "replace" : {
+              ".ia" : "",
+              ".mp4" : ""
+            },
+            "text" : [
+              "{title}",
+              "{name}"
+            ]
+          }
+        }
+      },
+      "name" : "archiveEpisodes",
+      "orElse" : "archiveSmallEpisodes",
+      "read" : [
+        {
+          "page" : "https://archive.org/metadata/{item}"
+        },
+        {
+          "field" : "files"
+        },
+        {
+          "filter" : {
+            "field" : "format",
+            "is" : [
+              "h.264",
+              "h.264 IA"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "episodes" : {
+          "streams" : {
+            "from" : "https://archive.org/download/{item}/{name}",
+            "match" : "\\.mp4$"
+          },
+          "title" : {
+            "replace" : {
+              ".ia" : "",
+              ".mp4" : ""
+            },
+            "text" : [
+              "{title}",
+              "{name}"
+            ]
+          }
+        }
+      },
+      "name" : "archiveSmallEpisodes",
+      "read" : [
+        {
+          "page" : "https://archive.org/metadata/{item}"
+        },
+        {
+          "field" : "files"
+        },
+        {
+          "filter" : {
+            "field" : "format",
+            "is" : [
+              "512Kb MPEG4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "tracks" : {
+          "title" : {
+            "replace" : {
+              ".mp3" : ""
+            },
+            "text" : [
+              "{title}",
+              "{name}"
+            ]
+          },
+          "url" : "https://archive.org/download/{item}/{name}"
+        }
+      },
+      "name" : "archiveTracks",
+      "orElse" : "archiveTracks128",
+      "read" : [
+        {
+          "page" : "https://archive.org/metadata/{item}"
+        },
+        {
+          "field" : "files"
+        },
+        {
+          "filter" : {
+            "field" : "format",
+            "is" : [
+              "VBR MP3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "tracks" : {
+          "title" : {
+            "replace" : {
+              ".mp3" : ""
+            },
+            "text" : [
+              "{title}",
+              "{name}"
+            ]
+          },
+          "url" : "https://archive.org/download/{item}/{name}"
+        }
+      },
+      "name" : "archiveTracks128",
+      "orElse" : "archiveTracks64",
+      "read" : [
+        {
+          "page" : "https://archive.org/metadata/{item}"
+        },
+        {
+          "field" : "files"
+        },
+        {
+          "filter" : {
+            "field" : "format",
+            "is" : [
+              "128Kbps MP3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "tracks" : {
+          "title" : {
+            "replace" : {
+              ".mp3" : ""
+            },
+            "text" : [
+              "{title}",
+              "{name}"
+            ]
+          },
+          "url" : "https://archive.org/download/{item}/{name}"
+        }
+      },
+      "name" : "archiveTracks64",
+      "orElse" : "archiveTracksMP3",
+      "read" : [
+        {
+          "page" : "https://archive.org/metadata/{item}"
+        },
+        {
+          "field" : "files"
+        },
+        {
+          "filter" : {
+            "field" : "format",
+            "is" : [
+              "64Kbps MP3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "tracks" : {
+          "title" : {
+            "replace" : {
+              ".mp3" : ""
+            },
+            "text" : [
+              "{title}",
+              "{name}"
+            ]
+          },
+          "url" : "https://archive.org/download/{item}/{name}"
+        }
+      },
+      "name" : "archiveTracksMP3",
+      "read" : [
+        {
+          "page" : "https://archive.org/metadata/{item}"
+        },
+        {
+          "field" : "files"
+        },
+        {
+          "filter" : {
+            "field" : "format",
+            "is" : [
+              "MP3"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "schemaVersion" : 1,
+  "url" : "https://archive.org"
+}

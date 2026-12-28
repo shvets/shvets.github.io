@@ -1,0 +1,425 @@
+{
+  "icon" : {
+    "url" : "https://www.nasa.gov/wp-content/plugins/nasa-hds-core-setup/assets/favicons/apple-touch-icon-180x180.png"
+  },
+  "kind" : "video",
+  "lists" : [
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "videos",
+      "opens" : {
+        "video" : {
+          "_0" : {
+            "episodes" : {
+              "step" : {
+                "_0" : "nasaStreams"
+              }
+            },
+            "seasons" : {
+              "step" : {
+                "_0" : "nasaStreams"
+              }
+            },
+            "series" : {
+              "never" : {
+
+              }
+            },
+            "streams" : "nasaStreams"
+          }
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/search",
+      "query" : {
+        "q" : "{topic}"
+      },
+      "step" : "nasaVideos",
+      "style" : "tiles"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "spacex",
+      "opens" : {
+        "video" : {
+          "_0" : {
+            "episodes" : {
+              "step" : {
+                "_0" : "nasaStreams"
+              }
+            },
+            "seasons" : {
+              "step" : {
+                "_0" : "nasaStreams"
+              }
+            },
+            "series" : {
+              "never" : {
+
+              }
+            },
+            "streams" : "nasaStreams"
+          }
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/search",
+      "query" : {
+        "q" : "spacex"
+      },
+      "step" : "nasaSpaceX",
+      "style" : "tiles"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "search",
+      "opens" : {
+        "video" : {
+          "_0" : {
+            "episodes" : {
+              "step" : {
+                "_0" : "nasaStreams"
+              }
+            },
+            "seasons" : {
+              "step" : {
+                "_0" : "nasaStreams"
+              }
+            },
+            "series" : {
+              "never" : {
+
+              }
+            },
+            "streams" : "nasaStreams"
+          }
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/search",
+      "query" : {
+        "q" : "{query}"
+      },
+      "step" : "nasaSearch",
+      "style" : "tiles"
+    }
+  ],
+  "menu" : [
+    {
+      "choices" : [
+        {
+          "arguments" : {
+            "topic" : "artemis"
+          },
+          "icon" : "moon.stars",
+          "list" : "videos",
+          "title" : "Artemis"
+        },
+        {
+          "arguments" : {
+            "topic" : "apollo"
+          },
+          "icon" : "moon",
+          "list" : "videos",
+          "title" : "Apollo"
+        },
+        {
+          "arguments" : {
+            "topic" : "international space station"
+          },
+          "icon" : "globe.americas",
+          "list" : "videos",
+          "title" : "Space Station"
+        },
+        {
+          "arguments" : {
+            "topic" : "mars"
+          },
+          "icon" : "circle.circle",
+          "list" : "videos",
+          "title" : "Mars"
+        },
+        {
+          "arguments" : {
+            "topic" : "hubble"
+          },
+          "icon" : "scope",
+          "list" : "videos",
+          "title" : "Hubble"
+        },
+        {
+          "arguments" : {
+            "topic" : "james webb space telescope"
+          },
+          "icon" : "hexagon",
+          "list" : "videos",
+          "title" : "James Webb"
+        },
+        {
+          "arguments" : {
+            "topic" : "earth"
+          },
+          "icon" : "globe",
+          "list" : "videos",
+          "title" : "Earth"
+        },
+        {
+          "arguments" : {
+            "topic" : "sun"
+          },
+          "icon" : "sun.max",
+          "list" : "videos",
+          "title" : "The Sun"
+        },
+        {
+          "arguments" : {
+            "topic" : "launch"
+          },
+          "icon" : "airplane.departure",
+          "list" : "videos",
+          "title" : "Launches"
+        },
+        {
+          "arguments" : {
+            "topic" : "spacewalk"
+          },
+          "icon" : "figure.walk",
+          "list" : "videos",
+          "title" : "Spacewalks"
+        }
+      ],
+      "icon" : "sparkles",
+      "title" : "Topics"
+    },
+    {
+      "choices" : [
+        {
+          "arguments" : {
+
+          },
+          "list" : "spacex",
+          "title" : "SpaceX"
+        }
+      ],
+      "icon" : "flame",
+      "title" : "SpaceX"
+    },
+    {
+      "choices" : [
+        {
+          "arguments" : {
+
+          },
+          "list" : "search",
+          "title" : "Search"
+        }
+      ],
+      "icon" : "magnifyingglass",
+      "title" : "Search"
+    }
+  ],
+  "name" : "NASA",
+  "protection" : "none",
+  "publicArchive" : true,
+  "recipes" : [
+    {
+      "makes" : {
+        "items" : {
+          "description" : "{data.0.description}",
+          "id" : "{data.0.nasa_id}",
+          "list" : [
+            "items"
+          ],
+          "name" : "{data.0.title}",
+          "perPage" : 24,
+          "tags" : [
+            "{data.0.center}"
+          ],
+          "thumb" : {
+            "replace" : {
+              "http://" : "https://"
+            },
+            "text" : "{links.0.href}"
+          },
+          "total" : "metadata.total_hits"
+        }
+      },
+      "name" : "nasaVideos",
+      "read" : [
+        {
+          "page" : "https://images-api.nasa.gov/search?media_type=video&q={topic}&page_size=24&page={page}"
+        },
+        {
+          "field" : "collection"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "items" : {
+          "description" : "{data.0.description}",
+          "id" : "{data.0.nasa_id}",
+          "list" : [
+            "items"
+          ],
+          "name" : "{data.0.title}",
+          "perPage" : 24,
+          "tags" : [
+            "{data.0.center}"
+          ],
+          "thumb" : {
+            "replace" : {
+              "http://" : "https://"
+            },
+            "text" : "{links.0.href}"
+          },
+          "total" : "metadata.total_hits"
+        }
+      },
+      "name" : "nasaSpaceX",
+      "read" : [
+        {
+          "page" : "https://images-api.nasa.gov/search?media_type=video&q=spacex&page_size=24&page={page}"
+        },
+        {
+          "field" : "collection"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "items" : {
+          "description" : "{data.0.description}",
+          "id" : "{data.0.nasa_id}",
+          "list" : [
+            "items"
+          ],
+          "name" : "{data.0.title}",
+          "perPage" : 24,
+          "tags" : [
+            "{data.0.center}"
+          ],
+          "thumb" : {
+            "replace" : {
+              "http://" : "https://"
+            },
+            "text" : "{links.0.href}"
+          },
+          "total" : "metadata.total_hits"
+        }
+      },
+      "name" : "nasaSearch",
+      "read" : [
+        {
+          "page" : "https://images-api.nasa.gov/search?media_type=video&q={query}&page_size=24&page={page}"
+        },
+        {
+          "field" : "collection"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "streams" : {
+          "from" : "{href}",
+          "match" : "~(large|medium|small|mobile)\\.mp4$",
+          "replace" : {
+            "http://" : "https://"
+          }
+        }
+      },
+      "name" : "nasaStreams",
+      "read" : [
+        {
+          "page" : "https://images-api.nasa.gov/asset/{item}"
+        },
+        {
+          "field" : "collection.items"
+        }
+      ]
+    }
+  ],
+  "schemaVersion" : 1,
+  "url" : "https://images.nasa.gov"
+}

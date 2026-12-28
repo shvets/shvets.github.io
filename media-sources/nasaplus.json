@@ -1,0 +1,715 @@
+{
+  "icon" : {
+    "asset" : "nasaplus-tile"
+  },
+  "kind" : "video",
+  "lists" : [
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "live",
+      "opens" : {
+        "video" : {
+          "_0" : {
+            "episodes" : {
+              "step" : {
+                "_0" : "nasaPlusLiveStream"
+              }
+            },
+            "seasons" : {
+              "step" : {
+                "_0" : "nasaPlusLiveStream"
+              }
+            },
+            "series" : {
+              "never" : {
+
+              }
+            },
+            "streams" : "nasaPlusLiveStream"
+          }
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/scheduled-events/",
+      "query" : {
+
+      },
+      "step" : "nasaPlusLive",
+      "style" : "tiles"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "latest",
+      "opens" : {
+        "video" : {
+          "_0" : {
+            "episodes" : {
+              "step" : {
+                "_0" : "nasaPlusStream"
+              }
+            },
+            "seasons" : {
+              "step" : {
+                "_0" : "nasaPlusStream"
+              }
+            },
+            "series" : {
+              "never" : {
+
+              }
+            },
+            "streams" : "nasaPlusStream"
+          }
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/",
+      "query" : {
+
+      },
+      "step" : "nasaPlusLatest",
+      "style" : "tiles"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "topic",
+      "opens" : {
+        "video" : {
+          "_0" : {
+            "episodes" : {
+              "step" : {
+                "_0" : "nasaPlusStream"
+              }
+            },
+            "seasons" : {
+              "step" : {
+                "_0" : "nasaPlusStream"
+              }
+            },
+            "series" : {
+              "never" : {
+
+              }
+            },
+            "streams" : "nasaPlusStream"
+          }
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/topics/",
+      "query" : {
+        "id" : "{topic}"
+      },
+      "step" : "nasaPlusTopic",
+      "style" : "tiles"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "series",
+      "opens" : {
+        "list" : {
+          "_0" : "seriesVideos"
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/series/",
+      "query" : {
+
+      },
+      "step" : "nasaPlusSeries",
+      "style" : "media"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "seriesVideos",
+      "opens" : {
+        "video" : {
+          "_0" : {
+            "episodes" : {
+              "step" : {
+                "_0" : "nasaPlusStream"
+              }
+            },
+            "seasons" : {
+              "step" : {
+                "_0" : "nasaPlusStream"
+              }
+            },
+            "series" : {
+              "never" : {
+
+              }
+            },
+            "streams" : "nasaPlusStream"
+          }
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/series/",
+      "query" : {
+        "id" : "{id}"
+      },
+      "step" : "nasaPlusSeriesVideos",
+      "style" : "tiles"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "search",
+      "opens" : {
+        "video" : {
+          "_0" : {
+            "episodes" : {
+              "step" : {
+                "_0" : "nasaPlusStream"
+              }
+            },
+            "seasons" : {
+              "step" : {
+                "_0" : "nasaPlusStream"
+              }
+            },
+            "series" : {
+              "never" : {
+
+              }
+            },
+            "streams" : "nasaPlusStream"
+          }
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/",
+      "query" : {
+        "s" : "{query}"
+      },
+      "step" : "nasaPlusSearch",
+      "style" : "tiles"
+    }
+  ],
+  "menu" : [
+    {
+      "choices" : [
+        {
+          "arguments" : {
+
+          },
+          "list" : "live",
+          "title" : "Live Events"
+        }
+      ],
+      "icon" : "dot.radiowaves.left.and.right",
+      "title" : "Live Events"
+    },
+    {
+      "choices" : [
+        {
+          "arguments" : {
+
+          },
+          "list" : "latest",
+          "title" : "Latest"
+        }
+      ],
+      "icon" : "sparkles",
+      "title" : "Latest"
+    },
+    {
+      "choices" : [
+        {
+          "arguments" : {
+            "topic" : "5"
+          },
+          "icon" : "person.2",
+          "list" : "topic",
+          "title" : "Humans in Space"
+        },
+        {
+          "arguments" : {
+            "topic" : "36"
+          },
+          "icon" : "film",
+          "list" : "topic",
+          "title" : "Documentaries"
+        },
+        {
+          "arguments" : {
+            "topic" : "35"
+          },
+          "icon" : "star",
+          "list" : "topic",
+          "title" : "NASA+ Originals"
+        },
+        {
+          "arguments" : {
+            "topic" : "605"
+          },
+          "icon" : "airplane.departure",
+          "list" : "topic",
+          "title" : "Launches"
+        },
+        {
+          "arguments" : {
+            "topic" : "22"
+          },
+          "icon" : "moon.stars",
+          "list" : "topic",
+          "title" : "The Universe"
+        },
+        {
+          "arguments" : {
+            "topic" : "28"
+          },
+          "icon" : "sun.max",
+          "list" : "topic",
+          "title" : "Solar System"
+        },
+        {
+          "arguments" : {
+            "topic" : "29"
+          },
+          "icon" : "globe.americas",
+          "list" : "topic",
+          "title" : "Earth"
+        },
+        {
+          "arguments" : {
+            "topic" : "31"
+          },
+          "icon" : "cpu",
+          "list" : "topic",
+          "title" : "Technology"
+        },
+        {
+          "arguments" : {
+            "topic" : "30"
+          },
+          "icon" : "airplane",
+          "list" : "topic",
+          "title" : "Aeronautics"
+        },
+        {
+          "arguments" : {
+            "topic" : "37"
+          },
+          "icon" : "clock.arrow.circlepath",
+          "list" : "topic",
+          "title" : "History"
+        },
+        {
+          "arguments" : {
+            "topic" : "33"
+          },
+          "icon" : "figure.and.child.holdinghands",
+          "list" : "topic",
+          "title" : "Kids"
+        },
+        {
+          "arguments" : {
+            "topic" : "34"
+          },
+          "icon" : "globe",
+          "list" : "topic",
+          "title" : "Español"
+        }
+      ],
+      "icon" : "square.grid.2x2",
+      "title" : "Topics"
+    },
+    {
+      "choices" : [
+        {
+          "arguments" : {
+
+          },
+          "list" : "series",
+          "title" : "Series"
+        }
+      ],
+      "icon" : "rectangle.stack",
+      "picker" : "series",
+      "title" : "Series"
+    },
+    {
+      "choices" : [
+        {
+          "arguments" : {
+
+          },
+          "list" : "search",
+          "title" : "Search"
+        }
+      ],
+      "icon" : "magnifyingglass",
+      "title" : "Search"
+    }
+  ],
+  "name" : "NASA+",
+  "protection" : "none",
+  "publicArchive" : true,
+  "recipes" : [
+    {
+      "makes" : {
+        "items" : {
+          "description" : {
+            "html" : true,
+            "text" : "{excerpt.rendered}"
+          },
+          "id" : "{id}",
+          "list" : [
+            "body"
+          ],
+          "name" : {
+            "html" : true,
+            "text" : "{title.rendered}"
+          },
+          "pages" : "headers.X-WP-TotalPages",
+          "tags" : [
+            "{meta.rating}"
+          ],
+          "thumb" : "{featured_image}"
+        }
+      },
+      "name" : "nasaPlusLatest",
+      "read" : [
+        {
+          "page" : "https://plus.nasa.gov/wp-json/wp/v2/video?per_page=24&page={page}&_envelope=1"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "items" : {
+          "description" : {
+            "html" : true,
+            "text" : "{excerpt.rendered}"
+          },
+          "id" : "{id}",
+          "list" : [
+            "body"
+          ],
+          "name" : {
+            "html" : true,
+            "text" : "{title.rendered}"
+          },
+          "pages" : "headers.X-WP-TotalPages",
+          "tags" : [
+            "{meta.rating}"
+          ],
+          "thumb" : "{featured_image}"
+        }
+      },
+      "name" : "nasaPlusTopic",
+      "read" : [
+        {
+          "page" : "https://plus.nasa.gov/wp-json/wp/v2/video?topic={topic}&per_page=24&page={page}&_envelope=1"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "items" : {
+          "description" : {
+            "html" : true,
+            "text" : "{excerpt.rendered}"
+          },
+          "id" : "{id}",
+          "list" : [
+            "body"
+          ],
+          "name" : {
+            "html" : true,
+            "text" : "{title.rendered}"
+          },
+          "pages" : "headers.X-WP-TotalPages",
+          "tags" : [
+            "{meta.rating}"
+          ],
+          "thumb" : "{featured_image}"
+        }
+      },
+      "name" : "nasaPlusSeriesVideos",
+      "read" : [
+        {
+          "page" : "https://plus.nasa.gov/wp-json/wp/v2/video?series={id}&per_page=24&page={page}&_envelope=1"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "items" : {
+          "description" : {
+            "html" : true,
+            "text" : "{excerpt.rendered}"
+          },
+          "id" : "{id}",
+          "list" : [
+            "body"
+          ],
+          "name" : {
+            "html" : true,
+            "text" : "{title.rendered}"
+          },
+          "pages" : "headers.X-WP-TotalPages",
+          "tags" : [
+            "{meta.rating}"
+          ],
+          "thumb" : "{featured_image}"
+        }
+      },
+      "name" : "nasaPlusSearch",
+      "read" : [
+        {
+          "page" : "https://plus.nasa.gov/wp-json/wp/v2/video?search={query}&per_page=24&page={page}&_envelope=1"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "items" : {
+          "description" : {
+            "html" : true,
+            "text" : "{description}"
+          },
+          "id" : "{id}",
+          "kind" : "list",
+          "name" : {
+            "html" : true,
+            "text" : "{name}"
+          }
+        }
+      },
+      "name" : "nasaPlusSeries",
+      "read" : [
+        {
+          "page" : "https://plus.nasa.gov/wp-json/wp/v2/series?hide_empty=true&per_page=100"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "items" : {
+          "description" : {
+            "html" : true,
+            "text" : "{content.rendered}"
+          },
+          "id" : "{id}",
+          "list" : [
+            "body"
+          ],
+          "name" : {
+            "html" : true,
+            "text" : "{title.rendered}"
+          },
+          "pages" : "headers.X-WP-TotalPages",
+          "thumb" : "{_embedded.wp:featuredmedia.0.source_url}"
+        }
+      },
+      "name" : "nasaPlusLive",
+      "read" : [
+        {
+          "page" : "https://plus.nasa.gov/wp-json/wp/v2/scheduled_video?per_page=24&page={page}&_envelope=1&_embed=wp:featuredmedia"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "stream" : {
+          "qualitiesFolder" : "nasa-plus",
+          "qualitiesName" : "{item}",
+          "url" : "{video-url}"
+        }
+      },
+      "name" : "nasaPlusStream",
+      "read" : [
+        {
+          "page" : "https://plus.nasa.gov/wp-json/wp/v2/video/{item}?_fields=id,meta"
+        },
+        {
+          "field" : "meta"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "stream" : {
+          "qualitiesFolder" : "nasa-plus",
+          "qualitiesName" : "{item}",
+          "url" : "{video-url}"
+        }
+      },
+      "name" : "nasaPlusLiveStream",
+      "read" : [
+        {
+          "page" : "https://plus.nasa.gov/wp-json/wp/v2/scheduled_video/{item}?_fields=id,meta"
+        },
+        {
+          "field" : "meta"
+        }
+      ]
+    }
+  ],
+  "schemaVersion" : 1,
+  "url" : "https://plus.nasa.gov"
+}
