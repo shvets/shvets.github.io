@@ -127,6 +127,7 @@
       "alternativeCards" : [
 
       ],
+      "bookTracks" : "archiveTracks",
       "card" : {
         "icon" : {
           "thumb" : {
@@ -148,27 +149,11 @@
 
         ]
       },
-      "name" : "videoSearch",
+      "movieStreams" : "archiveStreams",
+      "name" : "search",
       "opens" : {
-        "video" : {
-          "_0" : {
-            "episodes" : {
-              "step" : {
-                "_0" : "archiveEpisodes"
-              }
-            },
-            "seasons" : {
-              "step" : {
-                "_0" : "archiveSeason"
-              }
-            },
-            "series" : {
-              "never" : {
-
-              }
-            },
-            "streams" : "archiveStreams"
-          }
+        "list" : {
+          "_0" : "videos"
         }
       },
       "paging" : {
@@ -180,7 +165,7 @@
       "query" : {
         "query" : "{query}"
       },
-      "step" : "archiveVideoSearch",
+      "step" : "archiveSearch",
       "style" : "tiles"
     },
     {
@@ -225,50 +210,6 @@
       },
       "squarePictures" : true,
       "step" : "archiveAudio",
-      "style" : "tiles"
-    },
-    {
-      "alternativeCards" : [
-
-      ],
-      "card" : {
-        "icon" : {
-          "thumb" : {
-
-          }
-        },
-        "id" : {
-          "text" : {
-            "_0" : ""
-          }
-        },
-        "items" : "",
-        "name" : {
-          "text" : {
-            "_0" : ""
-          }
-        },
-        "tags" : [
-
-        ]
-      },
-      "name" : "audioSearch",
-      "opens" : {
-        "book" : {
-          "tracks" : "archiveTracks"
-        }
-      },
-      "paging" : {
-        "none" : {
-
-        }
-      },
-      "path" : "/search",
-      "query" : {
-        "query" : "{query}"
-      },
-      "squarePictures" : true,
-      "step" : "archiveAudioSearch",
       "style" : "tiles"
     }
   ],
@@ -368,17 +309,8 @@
           "arguments" : {
 
           },
-          "icon" : "film",
-          "list" : "videoSearch",
-          "title" : "Videos"
-        },
-        {
-          "arguments" : {
-
-          },
-          "icon" : "headphones",
-          "list" : "audioSearch",
-          "title" : "Audio"
+          "list" : "search",
+          "title" : "Search"
         }
       ],
       "icon" : "magnifyingglass",
@@ -414,7 +346,7 @@
       "name" : "archiveVideos",
       "read" : [
         {
-          "page" : "https://archive.org/advancedsearch.php?q=collection%3A{collection}+AND+format%3A%28%22h.264%22+OR+%22h.264+IA%22+OR+%22512Kb+MPEG4%22%29+AND+-access-restricted-item%3Atrue&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=year&sort%5B%5D=downloads+desc&rows=24&page={page}&output=json"
+          "page" : "https://archive.org/advancedsearch.php?q=collection%3A{collection}+AND+format%3A%28%22h.264%22+OR+%22h.264+IA%22+OR+%22512Kb+MPEG4%22%29+AND+-access-restricted-item%3Atrue&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=mediatype&sort%5B%5D=downloads+desc&rows=24&page={page}&output=json"
         },
         {
           "field" : "response"
@@ -446,7 +378,7 @@
       "name" : "archiveTV",
       "read" : [
         {
-          "page" : "https://archive.org/advancedsearch.php?q=collection%3Aclassic_tv+AND+format%3A%28%22h.264%22+OR+%22h.264+IA%22+OR+%22512Kb+MPEG4%22%29+AND+-access-restricted-item%3Atrue&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=year&sort%5B%5D=downloads+desc&rows=24&page={page}&output=json"
+          "page" : "https://archive.org/advancedsearch.php?q=collection%3Aclassic_tv+AND+format%3A%28%22h.264%22+OR+%22h.264+IA%22+OR+%22512Kb+MPEG4%22%29+AND+-access-restricted-item%3Atrue&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=mediatype&sort%5B%5D=downloads+desc&rows=24&page={page}&output=json"
         },
         {
           "field" : "response"
@@ -456,6 +388,13 @@
     {
       "makes" : {
         "items" : {
+          "book" : {
+            "field" : "mediatype",
+            "is" : [
+              "audio",
+              "etree"
+            ]
+          },
           "description" : {
             "html" : true,
             "text" : "{description}"
@@ -475,10 +414,10 @@
           "total" : "numFound"
         }
       },
-      "name" : "archiveVideoSearch",
+      "name" : "archiveSearch",
       "read" : [
         {
-          "page" : "https://archive.org/advancedsearch.php?q={query}+AND+mediatype%3Amovies+AND+format%3A%28%22h.264%22+OR+%22h.264+IA%22+OR+%22512Kb+MPEG4%22%29+AND+-access-restricted-item%3Atrue&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=year&sort%5B%5D=downloads+desc&rows=24&page={page}&output=json"
+          "page" : "https://archive.org/advancedsearch.php?q={query}+AND+%28%28mediatype%3Amovies+AND+format%3A%28%22h.264%22+OR+%22h.264+IA%22+OR+%22512Kb+MPEG4%22%29%29+OR+mediatype%3A%28audio+OR+etree%29%29+AND+-access-restricted-item%3Atrue&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=mediatype&sort%5B%5D=downloads+desc&rows=24&page={page}&output=json"
         },
         {
           "field" : "response"
@@ -510,39 +449,7 @@
       "name" : "archiveAudio",
       "read" : [
         {
-          "page" : "https://archive.org/advancedsearch.php?q=collection%3A{collection}+AND+-access-restricted-item%3Atrue&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=year&sort%5B%5D=downloads+desc&rows=24&page={page}&output=json"
-        },
-        {
-          "field" : "response"
-        }
-      ]
-    },
-    {
-      "makes" : {
-        "items" : {
-          "description" : {
-            "html" : true,
-            "text" : "{description}"
-          },
-          "id" : "{identifier}",
-          "kind" : "book",
-          "list" : [
-            "docs"
-          ],
-          "name" : "{title}",
-          "perPage" : 24,
-          "tags" : [
-            "{creator}",
-            "{year}"
-          ],
-          "thumb" : "https://archive.org/services/img/{identifier}",
-          "total" : "numFound"
-        }
-      },
-      "name" : "archiveAudioSearch",
-      "read" : [
-        {
-          "page" : "https://archive.org/advancedsearch.php?q={query}+AND+mediatype%3Aaudio+AND+format%3A%22VBR+MP3%22+AND+-access-restricted-item%3Atrue&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=year&sort%5B%5D=downloads+desc&rows=24&page={page}&output=json"
+          "page" : "https://archive.org/advancedsearch.php?q=collection%3A{collection}+AND+-access-restricted-item%3Atrue&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=mediatype&sort%5B%5D=downloads+desc&rows=24&page={page}&output=json"
         },
         {
           "field" : "response"
