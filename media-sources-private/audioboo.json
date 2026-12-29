@@ -1,0 +1,681 @@
+{
+  "icon" : {
+    "asset" : "audio-boo"
+  },
+  "kind" : "audio",
+  "lists" : [
+    {
+      "alternativeCards" : [
+        {
+          "icon" : {
+            "thumb" : {
+
+            }
+          },
+          "id" : {
+            "lastAttribute" : {
+              "_0" : "div.biography-title h2 a[href]",
+              "_1" : "href"
+            }
+          },
+          "items" : "div.biography-main",
+          "name" : {
+            "lastText" : {
+              "_0" : "div.biography-title h2 a[href]"
+            }
+          },
+          "tags" : [
+            {
+              "texts" : {
+                "_0" : "div.biography-content a[href]:not([href*=/tags/])",
+                "separator" : ", "
+              }
+            },
+            {
+              "texts" : {
+                "_0" : "div.biography-content a[href*=/tags/]",
+                "separator" : ", "
+              }
+            },
+            {
+              "regex" : {
+                "_0" : "div.biography-content",
+                "pattern" : "Время:\\s*([\\d:]+)"
+              }
+            }
+          ],
+          "thumb" : {
+            "attribute" : {
+              "_0" : "div.biography-image img",
+              "_1" : "src"
+            }
+          }
+        }
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "attribute" : {
+            "_0" : "h2.card__title a",
+            "_1" : "href"
+          }
+        },
+        "items" : "div#dle-content div#dle-content article[class=card d-flex]",
+        "name" : {
+          "text" : {
+            "_0" : "h2.card__title a"
+          }
+        },
+        "tags" : [
+          {
+            "texts" : {
+              "_0" : "ul.card__list li:contains(Жанр:) a",
+              "separator" : ", "
+            }
+          },
+          {
+            "texts" : {
+              "_0" : "ul.card__list li:contains(Исполнитель:) a",
+              "separator" : ", "
+            }
+          },
+          {
+            "regex" : {
+              "_0" : "ul.card__list li:contains(Время:)",
+              "pattern" : "Время:\\s*([\\d:]+)"
+            }
+          }
+        ],
+        "thumb" : {
+          "attribute" : {
+            "_0" : "a.card__img img",
+            "_1" : "src"
+          }
+        }
+      },
+      "name" : "new",
+      "opens" : {
+        "book" : {
+          "tracks" : "playerFile"
+        }
+      },
+      "pagePath" : "page/{page}/",
+      "paging" : {
+        "untilEmpty" : {
+
+        }
+      },
+      "path" : "/",
+      "query" : {
+
+      },
+      "style" : "media"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "letter" : {
+
+          }
+        },
+        "id" : {
+          "attribute" : {
+            "_0" : "a",
+            "_1" : "href"
+          }
+        },
+        "items" : "div.left-col a.alfavit",
+        "name" : {
+          "text" : {
+            "_0" : "a"
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "letters",
+      "opens" : {
+        "list" : {
+          "_0" : "authors"
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/",
+      "query" : {
+
+      },
+      "style" : "index"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumbOrInitials" : {
+
+          }
+        },
+        "id" : {
+          "attribute" : {
+            "_0" : "a",
+            "_1" : "href"
+          }
+        },
+        "items" : "div.news-item-content div a",
+        "name" : {
+          "text" : {
+            "_0" : "a"
+          }
+        },
+        "skipNames" : "^(ALIAS|\\d+$)",
+        "tags" : [
+
+        ]
+      },
+      "grouping" : {
+        "byLetter" : false,
+        "size" : 20
+      },
+      "name" : "authors",
+      "opens" : {
+        "list" : {
+          "_0" : "books"
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "{id}",
+      "query" : {
+
+      },
+      "style" : "menu"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumbOrInitials" : {
+
+          }
+        },
+        "id" : {
+          "attribute" : {
+            "_0" : "a",
+            "_1" : "href"
+          }
+        },
+        "items" : "div#dle-content div#dle-content span[class^=clouds] a",
+        "name" : {
+          "text" : {
+            "_0" : "a"
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "grouping" : {
+        "byLetter" : true,
+        "size" : 20
+      },
+      "name" : "narrators",
+      "opens" : {
+        "list" : {
+          "_0" : "books"
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/tags/",
+      "query" : {
+
+      },
+      "style" : "menu"
+    },
+    {
+      "alternativeCards" : [
+        {
+          "icon" : {
+            "thumb" : {
+
+            }
+          },
+          "id" : {
+            "lastAttribute" : {
+              "_0" : "div.biography-title h2 a[href]",
+              "_1" : "href"
+            }
+          },
+          "items" : "div.biography-main",
+          "name" : {
+            "lastText" : {
+              "_0" : "div.biography-title h2 a[href]"
+            }
+          },
+          "tags" : [
+            {
+              "texts" : {
+                "_0" : "div.biography-content a[href]:not([href*=/tags/])",
+                "separator" : ", "
+              }
+            },
+            {
+              "texts" : {
+                "_0" : "div.biography-content a[href*=/tags/]",
+                "separator" : ", "
+              }
+            },
+            {
+              "regex" : {
+                "_0" : "div.biography-content",
+                "pattern" : "Время:\\s*([\\d:]+)"
+              }
+            }
+          ],
+          "thumb" : {
+            "attribute" : {
+              "_0" : "div.biography-image img",
+              "_1" : "src"
+            }
+          }
+        }
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "attribute" : {
+            "_0" : "a",
+            "_1" : "href"
+          }
+        },
+        "items" : "div#dle-content div#dle-content article",
+        "name" : {
+          "attribute" : {
+            "_0" : "a img",
+            "_1" : "alt"
+          }
+        },
+        "tags" : [
+          {
+            "texts" : {
+              "_0" : "ul.card__list li:contains(Жанр:) a",
+              "separator" : ", "
+            }
+          },
+          {
+            "texts" : {
+              "_0" : "ul.card__list li:contains(Исполнитель:) a",
+              "separator" : ", "
+            }
+          },
+          {
+            "regex" : {
+              "_0" : "ul.card__list li:contains(Время:)",
+              "pattern" : "Время:\\s*([\\d:]+)"
+            }
+          }
+        ],
+        "thumb" : {
+          "attribute" : {
+            "_0" : "a img",
+            "_1" : "src"
+          }
+        }
+      },
+      "name" : "books",
+      "opens" : {
+        "book" : {
+          "tracks" : "playerFile"
+        }
+      },
+      "pagePath" : "page/{page}/",
+      "paging" : {
+        "untilEmpty" : {
+
+        }
+      },
+      "path" : "{id}",
+      "query" : {
+
+      },
+      "style" : "media"
+    },
+    {
+      "alternativeCards" : [
+        {
+          "icon" : {
+            "thumb" : {
+
+            }
+          },
+          "id" : {
+            "lastAttribute" : {
+              "_0" : "div.biography-title h2 a[href]",
+              "_1" : "href"
+            }
+          },
+          "items" : "div.biography-main",
+          "name" : {
+            "lastText" : {
+              "_0" : "div.biography-title h2 a[href]"
+            }
+          },
+          "tags" : [
+            {
+              "texts" : {
+                "_0" : "div.biography-content a[href]:not([href*=/tags/])",
+                "separator" : ", "
+              }
+            },
+            {
+              "texts" : {
+                "_0" : "div.biography-content a[href*=/tags/]",
+                "separator" : ", "
+              }
+            },
+            {
+              "regex" : {
+                "_0" : "div.biography-content",
+                "pattern" : "Время:\\s*([\\d:]+)"
+              }
+            }
+          ],
+          "thumb" : {
+            "attribute" : {
+              "_0" : "div.biography-image img",
+              "_1" : "src"
+            }
+          }
+        }
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "attribute" : {
+            "_0" : "h2.card__title a",
+            "_1" : "href"
+          }
+        },
+        "items" : "article.card",
+        "name" : {
+          "text" : {
+            "_0" : "h2.card__title a"
+          }
+        },
+        "tags" : [
+          {
+            "texts" : {
+              "_0" : "ul.card__list li:contains(Жанр:) a",
+              "separator" : ", "
+            }
+          },
+          {
+            "texts" : {
+              "_0" : "ul.card__list li:contains(Исполнитель:) a",
+              "separator" : ", "
+            }
+          },
+          {
+            "regex" : {
+              "_0" : "ul.card__list li:contains(Время:)",
+              "pattern" : "Время:\\s*([\\d:]+)"
+            }
+          }
+        ],
+        "thumb" : {
+          "attribute" : {
+            "_0" : "a.card__img img",
+            "_1" : "src"
+          }
+        }
+      },
+      "form" : {
+        "do" : "search",
+        "full_search" : "0",
+        "result_from" : "{first}",
+        "search_start" : "{page}",
+        "story" : "{query}",
+        "subaction" : "search"
+      },
+      "name" : "search",
+      "opens" : {
+        "book" : {
+          "tracks" : "playerFile"
+        }
+      },
+      "pageItems" : 10,
+      "paging" : {
+        "untilEmpty" : {
+
+        }
+      },
+      "path" : "/index.php",
+      "query" : {
+        "do" : "search"
+      },
+      "style" : "media"
+    }
+  ],
+  "menu" : [
+    {
+      "choices" : [
+        {
+          "arguments" : {
+
+          },
+          "list" : "new",
+          "title" : "New Books"
+        }
+      ],
+      "icon" : "books.vertical",
+      "title" : "Books"
+    },
+    {
+      "asPickers" : true,
+      "asTabs" : true,
+      "choices" : [
+        {
+          "arguments" : {
+
+          },
+          "icon" : "person.2",
+          "list" : "letters",
+          "title" : "Authors"
+        },
+        {
+          "arguments" : {
+
+          },
+          "icon" : "music.mic",
+          "list" : "narrators",
+          "title" : "Narrators"
+        }
+      ],
+      "icon" : "person.2",
+      "title" : "Authors & Narrators"
+    },
+    {
+      "choices" : [
+        {
+          "arguments" : {
+
+          },
+          "list" : "search",
+          "title" : "Search"
+        }
+      ],
+      "icon" : "magnifyingglass",
+      "title" : "Search"
+    }
+  ],
+  "name" : "Audio Boo",
+  "protection" : "browserCheck",
+  "recipes" : [
+    {
+      "makes" : {
+        "tracks" : {
+          "title" : "{title}",
+          "unwrap" : "/engine/go.php?url=",
+          "url" : "{file}"
+        }
+      },
+      "name" : "playerFile",
+      "orElse" : "listenPlayer",
+      "read" : [
+        {
+          "page" : "{item}"
+        },
+        {
+          "kind" : "list",
+          "script" : "file"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "tracks" : {
+          "title" : "{name}",
+          "url" : [
+            "{direct.0}",
+            "{folder}/audio/{index}/{version}"
+          ]
+        }
+      },
+      "name" : "listenPlayer",
+      "read" : [
+        {
+          "page" : "{item}"
+        },
+        {
+          "attribute" : {
+            "name" : "data-src",
+            "selector" : "div#ab-kino-preview iframe[data-src]"
+          }
+        },
+        {
+          "page" : "{value}/manifest"
+        },
+        {
+          "entries" : "tracks"
+        }
+      ]
+    }
+  ],
+  "related" : [
+    {
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "attribute" : {
+            "_0" : "a",
+            "_1" : "href"
+          }
+        },
+        "items" : "div.ab-rest div.ab-voice a.ab-row",
+        "name" : {
+          "text" : {
+            "_0" : "b"
+          }
+        },
+        "tags" : [
+          {
+            "text" : {
+              "_0" : "small"
+            }
+          },
+          {
+            "text" : {
+              "_0" : "span.ab-time"
+            }
+          }
+        ],
+        "thumb" : {
+          "attribute" : {
+            "_0" : "img",
+            "_1" : "src"
+          }
+        }
+      },
+      "like" : "new",
+      "title" : "Other Narrations"
+    },
+    {
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "attribute" : {
+            "_0" : "a",
+            "_1" : "href"
+          }
+        },
+        "items" : "div.ab-rest #somids a.ab-row",
+        "name" : {
+          "text" : {
+            "_0" : "b"
+          }
+        },
+        "tags" : [
+          {
+            "text" : {
+              "_0" : "small > span:eq(0)"
+            }
+          },
+          {
+            "text" : {
+              "_0" : "small > span:eq(1)"
+            }
+          }
+        ],
+        "thumb" : {
+          "attribute" : {
+            "_0" : "img",
+            "_1" : "src"
+          }
+        }
+      },
+      "like" : "new",
+      "title" : "Books of the Series"
+    }
+  ],
+  "revision" : "2026-12-24",
+  "schemaVersion" : 1,
+  "url" : "https://audioboo.org",
+  "whatsNew" : "New books' tracks, other narrations and books of the series"
+}

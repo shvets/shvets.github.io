@@ -1,0 +1,700 @@
+{
+  "details" : {
+    "description" : {
+      "paragraphs" : {
+        "_0" : "div.book_description"
+      }
+    },
+    "facts" : [
+      {
+        "label" : "Genre",
+        "value" : {
+          "texts" : {
+            "_0" : "div.book_genre_pretitle a",
+            "separator" : ", "
+          }
+        }
+      },
+      {
+        "label" : "Author",
+        "value" : {
+          "texts" : {
+            "_0" : "span.book_title_elem:has(span.page_title_gray:containsOwn(автор)) a",
+            "separator" : ", "
+          }
+        }
+      },
+      {
+        "label" : "Narrator",
+        "value" : {
+          "texts" : {
+            "_0" : "span.book_title_elem:has(span.page_title_gray:containsOwn(чита)) a",
+            "separator" : ", "
+          }
+        }
+      },
+      {
+        "label" : "Duration",
+        "value" : {
+          "ownText" : {
+            "_0" : "div:has(> span.book_info_label:containsOwn(Время звучания))"
+          }
+        }
+      }
+    ]
+  },
+  "icon" : {
+    "asset" : "knigavuhe"
+  },
+  "kind" : "audio",
+  "lists" : [
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "description" : {
+          "text" : {
+            "_0" : "div.bookitem_about"
+          }
+        },
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "attribute" : {
+            "_0" : "a.bookitem_cover",
+            "_1" : "href"
+          }
+        },
+        "items" : "div.bookitem",
+        "name" : {
+          "text" : {
+            "_0" : "div.bookitem_name a.bookitem_name"
+          }
+        },
+        "tags" : [
+          {
+            "texts" : {
+              "_0" : "span.bookitem_author a",
+              "separator" : ", "
+            }
+          },
+          {
+            "texts" : {
+              "_0" : "div.bookitem_genre a",
+              "separator" : ", "
+            }
+          },
+          {
+            "texts" : {
+              "_0" : "div.bookitem_meta a[href^=/reader/]",
+              "separator" : ", "
+            }
+          },
+          {
+            "text" : {
+              "_0" : "span.bookitem_meta_time"
+            }
+          }
+        ],
+        "thumb" : {
+          "attribute" : {
+            "_0" : "a.bookitem_cover img",
+            "_1" : "src"
+          }
+        }
+      },
+      "name" : "new",
+      "opens" : {
+        "book" : {
+          "tracks" : "playerScript"
+        }
+      },
+      "paging" : {
+        "numbers" : {
+          "_0" : "div.pn_page_buttons a"
+        }
+      },
+      "path" : "/new/",
+      "query" : {
+        "page" : "{page}"
+      },
+      "style" : "media"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "description" : {
+          "text" : {
+            "_0" : "div.bookitem_about"
+          }
+        },
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "attribute" : {
+            "_0" : "a.bookitem_cover",
+            "_1" : "href"
+          }
+        },
+        "items" : "div.bookitem",
+        "name" : {
+          "text" : {
+            "_0" : "div.bookitem_name a.bookitem_name"
+          }
+        },
+        "tags" : [
+          {
+            "texts" : {
+              "_0" : "span.bookitem_author a",
+              "separator" : ", "
+            }
+          },
+          {
+            "texts" : {
+              "_0" : "div.bookitem_genre a",
+              "separator" : ", "
+            }
+          },
+          {
+            "texts" : {
+              "_0" : "div.bookitem_meta a[href^=/reader/]",
+              "separator" : ", "
+            }
+          },
+          {
+            "text" : {
+              "_0" : "span.bookitem_meta_time"
+            }
+          }
+        ],
+        "thumb" : {
+          "attribute" : {
+            "_0" : "a.bookitem_cover img",
+            "_1" : "src"
+          }
+        }
+      },
+      "name" : "popular",
+      "opens" : {
+        "book" : {
+          "tracks" : "playerScript"
+        }
+      },
+      "paging" : {
+        "numbers" : {
+          "_0" : "div.pn_page_buttons a"
+        }
+      },
+      "path" : "/popular/",
+      "query" : {
+        "page" : "{page}"
+      },
+      "style" : "media"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "description" : {
+          "text" : {
+            "_0" : "div.genre2_item_description"
+          }
+        },
+        "icon" : {
+          "genre" : {
+            "fallback" : "book.pages"
+          }
+        },
+        "id" : {
+          "attribute" : {
+            "_0" : "a.genre2_item_name",
+            "_1" : "href"
+          }
+        },
+        "idPrefix" : "/",
+        "items" : "div.genre2_item",
+        "name" : {
+          "text" : {
+            "_0" : "a.genre2_item_name"
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "genres",
+      "opens" : {
+        "list" : {
+          "_0" : "books"
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/genres/",
+      "query" : {
+
+      },
+      "style" : "media"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "description" : {
+          "text" : {
+            "_0" : "div.legacy_people_books"
+          }
+        },
+        "icon" : {
+          "thumbOrInitials" : {
+
+          }
+        },
+        "id" : {
+          "attribute" : {
+            "_0" : "div.legacy_people_name a",
+            "_1" : "href"
+          }
+        },
+        "items" : "div.legacy_people_row",
+        "name" : {
+          "text" : {
+            "_0" : "div.legacy_people_name a"
+          }
+        },
+        "tags" : [
+
+        ],
+        "thumb" : {
+          "attribute" : {
+            "_0" : "a.legacy_people_avatar img",
+            "_1" : "src"
+          }
+        }
+      },
+      "name" : "authors",
+      "opens" : {
+        "list" : {
+          "_0" : "books"
+        }
+      },
+      "paging" : {
+        "numbers" : {
+          "_0" : "div.pn_page_buttons a"
+        }
+      },
+      "path" : "/authors/",
+      "query" : {
+        "asc" : "0",
+        "page" : "{page}",
+        "period" : "{period}",
+        "sort" : "popularity"
+      },
+      "style" : "media"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "description" : {
+          "text" : {
+            "_0" : "div.legacy_people_books"
+          }
+        },
+        "icon" : {
+          "thumbOrInitials" : {
+
+          }
+        },
+        "id" : {
+          "attribute" : {
+            "_0" : "div.legacy_people_name a",
+            "_1" : "href"
+          }
+        },
+        "items" : "div.legacy_people_row",
+        "name" : {
+          "text" : {
+            "_0" : "div.legacy_people_name a"
+          }
+        },
+        "tags" : [
+
+        ],
+        "thumb" : {
+          "attribute" : {
+            "_0" : "a.legacy_people_avatar img",
+            "_1" : "src"
+          }
+        }
+      },
+      "name" : "narrators",
+      "opens" : {
+        "list" : {
+          "_0" : "books"
+        }
+      },
+      "paging" : {
+        "numbers" : {
+          "_0" : "div.pn_page_buttons a"
+        }
+      },
+      "path" : "/readers/",
+      "query" : {
+        "asc" : "0",
+        "page" : "{page}",
+        "period" : "{period}",
+        "sort" : "rating"
+      },
+      "style" : "media"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "description" : {
+          "text" : {
+            "_0" : "div.bookitem_about"
+          }
+        },
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "attribute" : {
+            "_0" : "a.bookitem_cover",
+            "_1" : "href"
+          }
+        },
+        "items" : "div.bookitem",
+        "name" : {
+          "text" : {
+            "_0" : "div.bookitem_name a.bookitem_name"
+          }
+        },
+        "tags" : [
+          {
+            "texts" : {
+              "_0" : "span.bookitem_author a",
+              "separator" : ", "
+            }
+          },
+          {
+            "texts" : {
+              "_0" : "div.bookitem_genre a",
+              "separator" : ", "
+            }
+          },
+          {
+            "texts" : {
+              "_0" : "div.bookitem_meta a[href^=/reader/]",
+              "separator" : ", "
+            }
+          },
+          {
+            "text" : {
+              "_0" : "span.bookitem_meta_time"
+            }
+          }
+        ],
+        "thumb" : {
+          "attribute" : {
+            "_0" : "a.bookitem_cover img",
+            "_1" : "src"
+          }
+        }
+      },
+      "name" : "books",
+      "opens" : {
+        "book" : {
+          "tracks" : "playerScript"
+        }
+      },
+      "paging" : {
+        "numbers" : {
+          "_0" : "div.pn_page_buttons a"
+        }
+      },
+      "path" : "{id}",
+      "query" : {
+        "page" : "{page}"
+      },
+      "style" : "media"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "description" : {
+          "text" : {
+            "_0" : "div.bookitem_about"
+          }
+        },
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "attribute" : {
+            "_0" : "a.bookitem_cover",
+            "_1" : "href"
+          }
+        },
+        "items" : "div.bookitem",
+        "name" : {
+          "text" : {
+            "_0" : "div.bookitem_name a.bookitem_name"
+          }
+        },
+        "tags" : [
+          {
+            "texts" : {
+              "_0" : "span.bookitem_author a",
+              "separator" : ", "
+            }
+          },
+          {
+            "texts" : {
+              "_0" : "div.bookitem_genre a",
+              "separator" : ", "
+            }
+          },
+          {
+            "texts" : {
+              "_0" : "div.bookitem_meta a[href^=/reader/]",
+              "separator" : ", "
+            }
+          },
+          {
+            "text" : {
+              "_0" : "span.bookitem_meta_time"
+            }
+          }
+        ],
+        "thumb" : {
+          "attribute" : {
+            "_0" : "a.bookitem_cover img",
+            "_1" : "src"
+          }
+        }
+      },
+      "name" : "search",
+      "opens" : {
+        "book" : {
+          "tracks" : "playerScript"
+        }
+      },
+      "paging" : {
+        "numbers" : {
+          "_0" : "div.pn_page_buttons a"
+        }
+      },
+      "path" : "/search/",
+      "query" : {
+        "page" : "{page}",
+        "q" : "{query}"
+      },
+      "style" : "media"
+    }
+  ],
+  "menu" : [
+    {
+      "choices" : [
+        {
+          "arguments" : {
+
+          },
+          "icon" : "book",
+          "list" : "new",
+          "title" : "New Books"
+        },
+        {
+          "arguments" : {
+
+          },
+          "icon" : "star",
+          "list" : "popular",
+          "title" : "Popular Books"
+        },
+        {
+          "arguments" : {
+
+          },
+          "icon" : "theatermasks",
+          "isPicker" : true,
+          "list" : "genres",
+          "title" : "Genres"
+        }
+      ],
+      "icon" : "books.vertical",
+      "title" : "Books"
+    },
+    {
+      "asTabs" : true,
+      "choices" : [
+        {
+          "arguments" : {
+
+          },
+          "icon" : "person.2",
+          "list" : "authors",
+          "title" : "Authors"
+        },
+        {
+          "arguments" : {
+
+          },
+          "icon" : "music.mic",
+          "list" : "narrators",
+          "title" : "Narrators"
+        }
+      ],
+      "icon" : "person.2",
+      "title" : "Authors & Narrators",
+      "variants" : {
+        "choices" : [
+          {
+            "arguments" : {
+              "period" : "week"
+            },
+            "icon" : "calendar",
+            "title" : "By Week"
+          },
+          {
+            "arguments" : {
+              "period" : "month"
+            },
+            "icon" : "calendar.badge.clock",
+            "title" : "By Month"
+          },
+          {
+            "arguments" : {
+              "period" : "alltime"
+            },
+            "icon" : "infinity",
+            "isDefault" : true,
+            "title" : "All Time"
+          }
+        ],
+        "title" : "Period"
+      }
+    },
+    {
+      "choices" : [
+        {
+          "arguments" : {
+
+          },
+          "list" : "search",
+          "title" : "Search"
+        }
+      ],
+      "icon" : "magnifyingglass",
+      "title" : "Search"
+    }
+  ],
+  "name" : "Kniga v uhe",
+  "protection" : "none",
+  "recipes" : [
+    {
+      "makes" : {
+        "tracks" : {
+          "title" : "{title}",
+          "url" : "{url}"
+        }
+      },
+      "name" : "playerScript",
+      "read" : [
+        {
+          "page" : "{item}"
+        },
+        {
+          "objectsWith" : "url"
+        }
+      ]
+    }
+  ],
+  "related" : [
+    {
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "attribute" : {
+            "_0" : "a[href^=/book/]",
+            "_1" : "href"
+          }
+        },
+        "items" : "div.book_serie_block:has(div.book_serie_block_title:contains(Другие озвучки)) div.book_serie_block_item",
+        "name" : {
+          "text" : {
+            "_0" : "a[href^=/book/]"
+          }
+        },
+        "tags" : [
+          {
+            "textExcept" : {
+              "_0" : "div.book_serie_block_item",
+              "except" : "a[href^=/book/]"
+            }
+          }
+        ]
+      },
+      "like" : "new",
+      "title" : "Other Narrations"
+    },
+    {
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "attribute" : {
+            "_0" : "a[href^=/book/]",
+            "_1" : "href"
+          }
+        },
+        "items" : "div.book_serie_block:has(div.book_serie_block_title:contains(Цикл)) div.book_serie_block_item",
+        "name" : {
+          "text" : {
+            "_0" : "div.book_serie_block_item"
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "like" : "new",
+      "title" : "Books of the Series"
+    }
+  ],
+  "revision" : "2026-12-24",
+  "schemaVersion" : 1,
+  "url" : "https://knigavuhe.org",
+  "whatsNew" : "Other narrations and books of the series"
+}

@@ -1,0 +1,705 @@
+{
+  "icon" : {
+    "url" : "https://archive.org/services/img/librivoxaudio"
+  },
+  "kind" : "audio",
+  "lists" : [
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "latest",
+      "opens" : {
+        "book" : {
+          "tracks" : "libriVoxTracks"
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/latest",
+      "query" : {
+
+      },
+      "squarePictures" : true,
+      "step" : "libriVoxLatest",
+      "style" : "tiles"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "popular",
+      "opens" : {
+        "book" : {
+          "tracks" : "libriVoxTracks"
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/popular",
+      "query" : {
+
+      },
+      "squarePictures" : true,
+      "step" : "libriVoxPopular",
+      "style" : "tiles"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "genre",
+      "opens" : {
+        "book" : {
+          "tracks" : "libriVoxTracks"
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/genre",
+      "query" : {
+        "subject" : "{subject}"
+      },
+      "squarePictures" : true,
+      "step" : "libriVoxGenre",
+      "style" : "tiles"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "language",
+      "opens" : {
+        "book" : {
+          "tracks" : "libriVoxTracks"
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/language",
+      "query" : {
+        "language" : "{language}"
+      },
+      "squarePictures" : true,
+      "step" : "libriVoxLanguage",
+      "style" : "tiles"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumb" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "search",
+      "opens" : {
+        "book" : {
+          "tracks" : "libriVoxTracks"
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/search",
+      "query" : {
+        "query" : "{query}"
+      },
+      "squarePictures" : true,
+      "step" : "libriVoxSearch",
+      "style" : "tiles"
+    }
+  ],
+  "menu" : [
+    {
+      "choices" : [
+        {
+          "arguments" : {
+
+          },
+          "list" : "latest",
+          "title" : "Latest"
+        }
+      ],
+      "icon" : "sparkles",
+      "title" : "Latest"
+    },
+    {
+      "choices" : [
+        {
+          "arguments" : {
+
+          },
+          "list" : "popular",
+          "title" : "Popular"
+        }
+      ],
+      "icon" : "chart.bar",
+      "title" : "Popular"
+    },
+    {
+      "choices" : [
+        {
+          "arguments" : {
+            "subject" : "adventure"
+          },
+          "icon" : "map",
+          "list" : "genre",
+          "title" : "Adventure"
+        },
+        {
+          "arguments" : {
+            "subject" : "mystery"
+          },
+          "icon" : "magnifyingglass",
+          "list" : "genre",
+          "title" : "Mystery"
+        },
+        {
+          "arguments" : {
+            "subject" : "science fiction"
+          },
+          "icon" : "sparkles",
+          "list" : "genre",
+          "title" : "Science Fiction"
+        },
+        {
+          "arguments" : {
+            "subject" : "fantasy"
+          },
+          "icon" : "wand.and.stars",
+          "list" : "genre",
+          "title" : "Fantasy"
+        },
+        {
+          "arguments" : {
+            "subject" : "horror"
+          },
+          "icon" : "moon",
+          "list" : "genre",
+          "title" : "Horror"
+        },
+        {
+          "arguments" : {
+            "subject" : "romance"
+          },
+          "icon" : "heart",
+          "list" : "genre",
+          "title" : "Romance"
+        },
+        {
+          "arguments" : {
+            "subject" : "humor"
+          },
+          "icon" : "face.smiling",
+          "list" : "genre",
+          "title" : "Humor"
+        },
+        {
+          "arguments" : {
+            "subject" : "short stories"
+          },
+          "icon" : "text.book.closed",
+          "list" : "genre",
+          "title" : "Short Stories"
+        },
+        {
+          "arguments" : {
+            "subject" : "poetry"
+          },
+          "icon" : "text.quote",
+          "list" : "genre",
+          "title" : "Poetry"
+        },
+        {
+          "arguments" : {
+            "subject" : "drama"
+          },
+          "icon" : "theatermasks",
+          "list" : "genre",
+          "title" : "Drama"
+        },
+        {
+          "arguments" : {
+            "subject" : "children's"
+          },
+          "icon" : "teddybear",
+          "list" : "genre",
+          "title" : "Children's"
+        },
+        {
+          "arguments" : {
+            "subject" : "history"
+          },
+          "icon" : "building.columns",
+          "list" : "genre",
+          "title" : "History"
+        },
+        {
+          "arguments" : {
+            "subject" : "biography"
+          },
+          "icon" : "person",
+          "list" : "genre",
+          "title" : "Biography"
+        },
+        {
+          "arguments" : {
+            "subject" : "philosophy"
+          },
+          "icon" : "brain",
+          "list" : "genre",
+          "title" : "Philosophy"
+        },
+        {
+          "arguments" : {
+            "subject" : "religion"
+          },
+          "icon" : "book",
+          "list" : "genre",
+          "title" : "Religion"
+        }
+      ],
+      "icon" : "books.vertical",
+      "title" : "Genres"
+    },
+    {
+      "choices" : [
+        {
+          "arguments" : {
+            "language" : "eng"
+          },
+          "list" : "language",
+          "title" : "English"
+        },
+        {
+          "arguments" : {
+            "language" : "rus"
+          },
+          "list" : "language",
+          "title" : "Russian"
+        },
+        {
+          "arguments" : {
+            "language" : "deu"
+          },
+          "list" : "language",
+          "title" : "German"
+        },
+        {
+          "arguments" : {
+            "language" : "spa"
+          },
+          "list" : "language",
+          "title" : "Spanish"
+        },
+        {
+          "arguments" : {
+            "language" : "fre"
+          },
+          "list" : "language",
+          "title" : "French"
+        },
+        {
+          "arguments" : {
+            "language" : "nld"
+          },
+          "list" : "language",
+          "title" : "Dutch"
+        },
+        {
+          "arguments" : {
+            "language" : "ita"
+          },
+          "list" : "language",
+          "title" : "Italian"
+        },
+        {
+          "arguments" : {
+            "language" : "por"
+          },
+          "list" : "language",
+          "title" : "Portuguese"
+        },
+        {
+          "arguments" : {
+            "language" : "jpn"
+          },
+          "list" : "language",
+          "title" : "Japanese"
+        },
+        {
+          "arguments" : {
+            "language" : "pol"
+          },
+          "list" : "language",
+          "title" : "Polish"
+        }
+      ],
+      "icon" : "globe",
+      "title" : "Languages"
+    },
+    {
+      "choices" : [
+        {
+          "arguments" : {
+
+          },
+          "list" : "search",
+          "title" : "Search"
+        }
+      ],
+      "icon" : "magnifyingglass",
+      "title" : "Search"
+    }
+  ],
+  "name" : "LibriVox",
+  "protection" : "none",
+  "publicArchive" : true,
+  "recipes" : [
+    {
+      "makes" : {
+        "items" : {
+          "description" : {
+            "html" : true,
+            "text" : "{description}"
+          },
+          "id" : "{identifier}",
+          "kind" : "book",
+          "list" : [
+            "docs"
+          ],
+          "name" : "{title}",
+          "perPage" : 24,
+          "tags" : [
+            "{creator}",
+            "{year}"
+          ],
+          "thumb" : "https://archive.org/services/img/{identifier}",
+          "total" : "numFound"
+        }
+      },
+      "name" : "libriVoxLatest",
+      "read" : [
+        {
+          "page" : "https://archive.org/advancedsearch.php?q=collection%3Alibrivoxaudio+AND+%28format%3A%22VBR+MP3%22+OR+format%3A%2264Kbps+MP3%22%29+AND+-identifier%3ALibrivoxM4b%2A+AND+-access-restricted-item%3Atrue&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=mediatype&sort%5B%5D=publicdate+desc&rows=24&page={page}&output=json"
+        },
+        {
+          "field" : "response"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "items" : {
+          "description" : {
+            "html" : true,
+            "text" : "{description}"
+          },
+          "id" : "{identifier}",
+          "kind" : "book",
+          "list" : [
+            "docs"
+          ],
+          "name" : "{title}",
+          "perPage" : 24,
+          "tags" : [
+            "{creator}",
+            "{year}"
+          ],
+          "thumb" : "https://archive.org/services/img/{identifier}",
+          "total" : "numFound"
+        }
+      },
+      "name" : "libriVoxPopular",
+      "read" : [
+        {
+          "page" : "https://archive.org/advancedsearch.php?q=collection%3Alibrivoxaudio+AND+%28format%3A%22VBR+MP3%22+OR+format%3A%2264Kbps+MP3%22%29+AND+-identifier%3ALibrivoxM4b%2A+AND+-access-restricted-item%3Atrue&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=mediatype&sort%5B%5D=downloads+desc&rows=24&page={page}&output=json"
+        },
+        {
+          "field" : "response"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "items" : {
+          "description" : {
+            "html" : true,
+            "text" : "{description}"
+          },
+          "id" : "{identifier}",
+          "kind" : "book",
+          "list" : [
+            "docs"
+          ],
+          "name" : "{title}",
+          "perPage" : 24,
+          "tags" : [
+            "{creator}",
+            "{year}"
+          ],
+          "thumb" : "https://archive.org/services/img/{identifier}",
+          "total" : "numFound"
+        }
+      },
+      "name" : "libriVoxGenre",
+      "read" : [
+        {
+          "page" : "https://archive.org/advancedsearch.php?q=collection%3Alibrivoxaudio+AND+%28format%3A%22VBR+MP3%22+OR+format%3A%2264Kbps+MP3%22%29+AND+-identifier%3ALibrivoxM4b%2A+AND+-access-restricted-item%3Atrue+AND+subject%3A%22{subject}%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=mediatype&sort%5B%5D=downloads+desc&rows=24&page={page}&output=json"
+        },
+        {
+          "field" : "response"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "items" : {
+          "description" : {
+            "html" : true,
+            "text" : "{description}"
+          },
+          "id" : "{identifier}",
+          "kind" : "book",
+          "list" : [
+            "docs"
+          ],
+          "name" : "{title}",
+          "perPage" : 24,
+          "tags" : [
+            "{creator}",
+            "{year}"
+          ],
+          "thumb" : "https://archive.org/services/img/{identifier}",
+          "total" : "numFound"
+        }
+      },
+      "name" : "libriVoxLanguage",
+      "read" : [
+        {
+          "page" : "https://archive.org/advancedsearch.php?q=collection%3Alibrivoxaudio+AND+%28format%3A%22VBR+MP3%22+OR+format%3A%2264Kbps+MP3%22%29+AND+-identifier%3ALibrivoxM4b%2A+AND+-access-restricted-item%3Atrue+AND+language%3A{language}&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=mediatype&sort%5B%5D=downloads+desc&rows=24&page={page}&output=json"
+        },
+        {
+          "field" : "response"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "items" : {
+          "description" : {
+            "html" : true,
+            "text" : "{description}"
+          },
+          "id" : "{identifier}",
+          "kind" : "book",
+          "list" : [
+            "docs"
+          ],
+          "name" : "{title}",
+          "perPage" : 24,
+          "tags" : [
+            "{creator}",
+            "{year}"
+          ],
+          "thumb" : "https://archive.org/services/img/{identifier}",
+          "total" : "numFound"
+        }
+      },
+      "name" : "libriVoxSearch",
+      "read" : [
+        {
+          "page" : "https://archive.org/advancedsearch.php?q=collection%3Alibrivoxaudio+AND+%28format%3A%22VBR+MP3%22+OR+format%3A%2264Kbps+MP3%22%29+AND+-identifier%3ALibrivoxM4b%2A+AND+-access-restricted-item%3Atrue+AND+{query}&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=mediatype&sort%5B%5D=downloads+desc&rows=24&page={page}&output=json"
+        },
+        {
+          "field" : "response"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "tracks" : {
+          "title" : {
+            "replace" : {
+              ".mp3" : ""
+            },
+            "text" : [
+              "{title}",
+              "{name}"
+            ]
+          },
+          "url" : "https://archive.org/download/{item}/{name}"
+        }
+      },
+      "name" : "libriVoxTracks",
+      "orElse" : "libriVoxTracks64",
+      "read" : [
+        {
+          "page" : "https://archive.org/metadata/{item}"
+        },
+        {
+          "field" : "files"
+        },
+        {
+          "filter" : {
+            "field" : "format",
+            "is" : [
+              "VBR MP3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "tracks" : {
+          "title" : {
+            "replace" : {
+              ".mp3" : ""
+            },
+            "text" : [
+              "{title}",
+              "{name}"
+            ]
+          },
+          "url" : "https://archive.org/download/{item}/{name}"
+        }
+      },
+      "name" : "libriVoxTracks64",
+      "read" : [
+        {
+          "page" : "https://archive.org/metadata/{item}"
+        },
+        {
+          "field" : "files"
+        },
+        {
+          "filter" : {
+            "field" : "format",
+            "is" : [
+              "64Kbps MP3"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "schemaVersion" : 1,
+  "url" : "https://librivox.org"
+}
