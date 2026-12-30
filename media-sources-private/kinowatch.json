@@ -1582,21 +1582,6 @@
       "title" : "Series"
     },
     {
-      "choices" : [
-        {
-          "arguments" : {
-
-          },
-          "icon" : "sportscourt",
-          "list" : "sport",
-          "title" : "Sport"
-        }
-      ],
-      "icon" : "tv",
-      "showsPicker" : true,
-      "title" : "TV"
-    },
-    {
       "asPickers" : true,
       "asTabs" : true,
       "choices" : [
