@@ -177,7 +177,7 @@
           },
           "icon" : "film",
           "list" : "films",
-          "title" : "National Screening Room"
+          "title" : "Screening Room"
         },
         {
           "arguments" : {
@@ -185,7 +185,7 @@
           },
           "icon" : "figure.walk",
           "list" : "films",
-          "title" : "Work & Leisure, 1894–1915"
+          "title" : "1894–1915"
         },
         {
           "arguments" : {
@@ -193,7 +193,7 @@
           },
           "icon" : "paintpalette",
           "list" : "films",
-          "title" : "Early Animation"
+          "title" : "Animation"
         },
         {
           "arguments" : {
@@ -201,7 +201,7 @@
           },
           "icon" : "lightbulb",
           "list" : "films",
-          "title" : "Edison Films"
+          "title" : "Edison"
         },
         {
           "arguments" : {
@@ -209,7 +209,7 @@
           },
           "icon" : "flag",
           "list" : "films",
-          "title" : "Spanish-American War"
+          "title" : "War of 1898"
         }
       ],
       "icon" : "film",
@@ -223,7 +223,7 @@
           },
           "icon" : "music.quarternote.3",
           "list" : "recordings",
-          "title" : "National Jukebox"
+          "title" : "Jukebox"
         },
         {
           "arguments" : {
@@ -231,7 +231,7 @@
           },
           "icon" : "waveform",
           "list" : "recordings",
-          "title" : "Edison Recordings"
+          "title" : "Cylinders"
         }
       ],
       "icon" : "music.note",
