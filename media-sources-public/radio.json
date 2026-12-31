@@ -341,7 +341,24 @@
           "kind" : "book",
           "name" : "{name}",
           "tags" : [
-            "{country}",
+            {
+              "text" : "{countrycode}",
+              "values" : {
+                "countrycode" : {
+                  "CA" : "Canada",
+                  "DE" : "Germany",
+                  "ES" : "Spain",
+                  "FR" : "France",
+                  "GB" : "UK",
+                  "IL" : "Israel",
+                  "IT" : "Italy",
+                  "PL" : "Poland",
+                  "RU" : "Russia",
+                  "UA" : "Ukraine",
+                  "US" : "US"
+                }
+              }
+            },
             "{codec}"
           ],
           "thumb" : "{favicon}"
@@ -365,7 +382,24 @@
           "kind" : "book",
           "name" : "{name}",
           "tags" : [
-            "{country}",
+            {
+              "text" : "{countrycode}",
+              "values" : {
+                "countrycode" : {
+                  "CA" : "Canada",
+                  "DE" : "Germany",
+                  "ES" : "Spain",
+                  "FR" : "France",
+                  "GB" : "UK",
+                  "IL" : "Israel",
+                  "IT" : "Italy",
+                  "PL" : "Poland",
+                  "RU" : "Russia",
+                  "UA" : "Ukraine",
+                  "US" : "US"
+                }
+              }
+            },
             "{codec}"
           ],
           "thumb" : "{favicon}"
@@ -604,6 +638,24 @@
             }
           },
           "tags" : [
+            {
+              "text" : "{countrycode}",
+              "values" : {
+                "countrycode" : {
+                  "CA" : "Canada",
+                  "DE" : "Germany",
+                  "ES" : "Spain",
+                  "FR" : "France",
+                  "GB" : "UK",
+                  "IL" : "Israel",
+                  "IT" : "Italy",
+                  "PL" : "Poland",
+                  "RU" : "Russia",
+                  "UA" : "Ukraine",
+                  "US" : "US"
+                }
+              }
+            },
             "{codec}"
           ],
           "thumb" : "{favicon}"
@@ -640,8 +692,9 @@
       ]
     }
   ],
-  "revision" : "2026-12-31c",
+  "revision" : "2026-12-31d",
   "schemaVersion" : 1,
+  "searchesAlone" : true,
   "shelf" : {
     "icon" : "star",
     "name" : "My Stations"
