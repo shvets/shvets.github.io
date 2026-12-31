@@ -1,0 +1,420 @@
+{
+  "icon" : {
+    "symbol" : "radio"
+  },
+  "kind" : "audio",
+  "lists" : [
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumbOrInitials" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "filterable" : true,
+      "name" : "top",
+      "opens" : {
+        "book" : {
+          "tracks" : "radioStream"
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/top",
+      "query" : {
+
+      },
+      "squarePictures" : true,
+      "step" : "radioTop",
+      "style" : "tiles"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumbOrInitials" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "filterable" : true,
+      "name" : "language",
+      "opens" : {
+        "book" : {
+          "tracks" : "radioStream"
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/language/{language}",
+      "query" : {
+
+      },
+      "squarePictures" : true,
+      "step" : "radioLanguage",
+      "style" : "tiles"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumbOrInitials" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "filterable" : true,
+      "name" : "country",
+      "opens" : {
+        "book" : {
+          "tracks" : "radioStream"
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/country/{country}",
+      "query" : {
+
+      },
+      "squarePictures" : true,
+      "step" : "radioCountry",
+      "style" : "tiles"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumbOrInitials" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "search",
+      "opens" : {
+        "book" : {
+          "tracks" : "radioStream"
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/search",
+      "query" : {
+        "name" : "{query}"
+      },
+      "squarePictures" : true,
+      "step" : "radioSearch",
+      "style" : "tiles"
+    }
+  ],
+  "menu" : [
+    {
+      "choices" : [
+        {
+          "arguments" : {
+
+          },
+          "list" : "top",
+          "title" : "Top"
+        }
+      ],
+      "icon" : "chart.bar",
+      "title" : "Top"
+    },
+    {
+      "choices" : [
+        {
+          "arguments" : {
+            "language" : "russian"
+          },
+          "icon" : "character.bubble",
+          "list" : "language",
+          "title" : "Russian"
+        },
+        {
+          "arguments" : {
+            "language" : "ukrainian"
+          },
+          "icon" : "character.bubble",
+          "list" : "language",
+          "title" : "Ukrainian"
+        },
+        {
+          "arguments" : {
+            "language" : "english"
+          },
+          "icon" : "character.bubble",
+          "list" : "language",
+          "title" : "English"
+        },
+        {
+          "arguments" : {
+            "language" : "german"
+          },
+          "icon" : "character.bubble",
+          "list" : "language",
+          "title" : "German"
+        },
+        {
+          "arguments" : {
+            "language" : "hebrew"
+          },
+          "icon" : "character.bubble",
+          "list" : "language",
+          "title" : "Hebrew"
+        }
+      ],
+      "icon" : "character.bubble",
+      "title" : "Languages"
+    },
+    {
+      "choices" : [
+        {
+          "arguments" : {
+            "country" : "RU"
+          },
+          "icon" : "flag",
+          "list" : "country",
+          "title" : "Russia"
+        },
+        {
+          "arguments" : {
+            "country" : "UA"
+          },
+          "icon" : "flag",
+          "list" : "country",
+          "title" : "Ukraine"
+        },
+        {
+          "arguments" : {
+            "country" : "IL"
+          },
+          "icon" : "flag",
+          "list" : "country",
+          "title" : "Israel"
+        },
+        {
+          "arguments" : {
+            "country" : "US"
+          },
+          "icon" : "flag",
+          "list" : "country",
+          "title" : "US"
+        },
+        {
+          "arguments" : {
+            "country" : "GB"
+          },
+          "icon" : "flag",
+          "list" : "country",
+          "title" : "UK"
+        },
+        {
+          "arguments" : {
+            "country" : "DE"
+          },
+          "icon" : "flag",
+          "list" : "country",
+          "title" : "Germany"
+        }
+      ],
+      "icon" : "flag",
+      "title" : "Countries"
+    },
+    {
+      "choices" : [
+        {
+          "arguments" : {
+
+          },
+          "list" : "search",
+          "title" : "Search"
+        }
+      ],
+      "icon" : "magnifyingglass",
+      "title" : "Search"
+    }
+  ],
+  "name" : "Radio",
+  "protection" : "none",
+  "recipes" : [
+    {
+      "makes" : {
+        "items" : {
+          "id" : "{url_resolved}",
+          "kind" : "book",
+          "name" : "{name}",
+          "tags" : [
+            "{country}",
+            "{codec}"
+          ],
+          "thumb" : "{favicon}"
+        }
+      },
+      "name" : "radioTop",
+      "read" : [
+        {
+          "page" : "https://all.api.radio-browser.info/json/stations/topvote/200?hidebroken=true"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "items" : {
+          "id" : "{url_resolved}",
+          "kind" : "book",
+          "name" : "{name}",
+          "tags" : [
+            "{country}",
+            "{codec}"
+          ],
+          "thumb" : "{favicon}"
+        }
+      },
+      "name" : "radioLanguage",
+      "read" : [
+        {
+          "page" : "https://all.api.radio-browser.info/json/stations/search?language={language}&order=votes&reverse=true&hidebroken=true&limit=300"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "items" : {
+          "id" : "{url_resolved}",
+          "kind" : "book",
+          "name" : "{name}",
+          "tags" : [
+            "{country}",
+            "{codec}"
+          ],
+          "thumb" : "{favicon}"
+        }
+      },
+      "name" : "radioCountry",
+      "read" : [
+        {
+          "page" : "https://all.api.radio-browser.info/json/stations/search?countrycode={country}&order=votes&reverse=true&hidebroken=true&limit=300"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "items" : {
+          "id" : "{url_resolved}",
+          "kind" : "book",
+          "name" : "{name}",
+          "tags" : [
+            "{country}",
+            "{codec}"
+          ],
+          "thumb" : "{favicon}"
+        }
+      },
+      "name" : "radioSearch",
+      "read" : [
+        {
+          "page" : "https://all.api.radio-browser.info/json/stations/search?name={query}&order=votes&reverse=true&hidebroken=true&limit=100"
+        }
+      ]
+    },
+    {
+      "makes" : {
+        "tracks" : {
+          "title" : "",
+          "url" : "{item}"
+        }
+      },
+      "name" : "radioStream",
+      "read" : [
+
+      ]
+    }
+  ],
+  "revision" : "2026-12-30",
+  "schemaVersion" : 1,
+  "shelf" : {
+    "icon" : "star",
+    "name" : "My Stations"
+  },
+  "url" : "https://www.radio-browser.info",
+  "userAgent" : "MediaApp/1.0",
+  "whatsNew" : "Internet radio stations, by language and country"
+}
