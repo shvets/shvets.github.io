@@ -182,6 +182,50 @@
 
         ]
       },
+      "name" : "russia",
+      "opens" : {
+        "book" : {
+          "tracks" : "radioStream"
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/russia",
+      "query" : {
+
+      },
+      "squarePictures" : true,
+      "step" : "radioRussia",
+      "style" : "tiles"
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumbOrInitials" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
       "name" : "search",
       "opens" : {
         "book" : {
@@ -204,13 +248,23 @@
   ],
   "menu" : [
     {
+      "asTabs" : true,
       "choices" : [
         {
           "arguments" : {
 
           },
+          "icon" : "star",
+          "list" : "russia",
+          "title" : "Russia"
+        },
+        {
+          "arguments" : {
+
+          },
+          "icon" : "globe",
           "list" : "stations",
-          "title" : "Stations"
+          "title" : "All Stations"
         }
       ],
       "icon" : "radio",
@@ -279,6 +333,96 @@
     },
     {
       "makes" : {
+        "items" : {
+          "id" : "{url_resolved}",
+          "kind" : "book",
+          "name" : {
+            "text" : "{stationuuid}",
+            "values" : {
+              "stationuuid" : {
+                "008647d2-bb5b-4c4e-a552-dcf803313cc8" : "Радио Jazz",
+                "033fe547-b71c-4ea0-8274-e6522444629c" : "Русское Радио",
+                "16ba795e-2c04-49a2-8fdf-5aa06e877b86" : "Rock FM",
+                "1b364a9c-f308-49df-be90-51725d264493" : "Ретро FM",
+                "37909169-8089-4cc9-9914-51e37e0ab068" : "Серебряный Дождь",
+                "39094c88-fc5d-4628-b5e7-5884b58ba8a5" : "Звезда",
+                "4c6b99d6-4a4f-452d-af3a-3a8bb4b0a155" : "Хит FM",
+                "5066b732-444c-4e9b-9bf2-bd0b79a0af06" : "Европа Плюс",
+                "63688c44-e90b-11e8-a471-52543be04c81" : "Радио Ваня",
+                "711f2e4e-90b0-4117-86dd-7905f0e1c27e" : "Вести FM",
+                "756183e3-cc68-4195-b2c7-531a6cbc2f5a" : "Коммерсантъ FM",
+                "780b212d-189c-45e2-828d-76cc6164ef5f" : "Юмор FM",
+                "82c68413-fc62-4ce2-97d1-087f89eeb13c" : "Орфей",
+                "922d21a3-6883-4aa7-9278-43fdc58a5814" : "Авторадио",
+                "9606d076-0601-11e8-ae97-52543be04c81" : "Радио России",
+                "9614aa8d-0601-11e8-ae97-52543be04c81" : "Маяк",
+                "961acb20-0601-11e8-ae97-52543be04c81" : "Радио Культура",
+                "961e5274-0601-11e8-ae97-52543be04c81" : "Дорожное радио",
+                "9643f966-0601-11e8-ae97-52543be04c81" : "Радио Шансон",
+                "996ea893-621d-11e9-a622-52543be04c81" : "Наше Радио",
+                "af96a136-3249-4686-9ab0-c0f7c86fc2d3" : "Comedy Radio",
+                "afa1652d-7afa-43b9-933c-e1d3820ab304" : "Новое Радио",
+                "bd9f56b0-1bb3-4f93-b681-a93ba7035f66" : "Радио Мир",
+                "c6ab651b-a2ff-47d8-a6f9-1cc886d23498" : "Радио Дача",
+                "d84bd295-68b9-4621-9b01-2344a1e0efb5" : "DFM",
+                "e4a7e1e4-263c-11e9-a80b-52543be04c81" : "Радио 7",
+                "e6e752b8-db40-4e6a-8313-9d5758548733" : "Радио Ultra",
+                "f7abedb5-6ae8-44c1-89b4-1980f0a4c1e3" : "Детское радио",
+                "fb9bcbf8-67c9-40ee-9f92-e643e796fd72" : "Business FM"
+              }
+            }
+          },
+          "order" : {
+            "text" : "{stationuuid}",
+            "values" : {
+              "stationuuid" : {
+                "008647d2-bb5b-4c4e-a552-dcf803313cc8" : "020",
+                "033fe547-b71c-4ea0-8274-e6522444629c" : "011",
+                "16ba795e-2c04-49a2-8fdf-5aa06e877b86" : "018",
+                "1b364a9c-f308-49df-be90-51725d264493" : "012",
+                "37909169-8089-4cc9-9914-51e37e0ab068" : "021",
+                "39094c88-fc5d-4628-b5e7-5884b58ba8a5" : "007",
+                "4c6b99d6-4a4f-452d-af3a-3a8bb4b0a155" : "015",
+                "5066b732-444c-4e9b-9bf2-bd0b79a0af06" : "010",
+                "63688c44-e90b-11e8-a471-52543be04c81" : "025",
+                "711f2e4e-90b0-4117-86dd-7905f0e1c27e" : "003",
+                "756183e3-cc68-4195-b2c7-531a6cbc2f5a" : "006",
+                "780b212d-189c-45e2-828d-76cc6164ef5f" : "027",
+                "82c68413-fc62-4ce2-97d1-087f89eeb13c" : "009",
+                "922d21a3-6883-4aa7-9278-43fdc58a5814" : "013",
+                "9606d076-0601-11e8-ae97-52543be04c81" : "001",
+                "9614aa8d-0601-11e8-ae97-52543be04c81" : "002",
+                "961acb20-0601-11e8-ae97-52543be04c81" : "004",
+                "961e5274-0601-11e8-ae97-52543be04c81" : "022",
+                "9643f966-0601-11e8-ae97-52543be04c81" : "014",
+                "996ea893-621d-11e9-a622-52543be04c81" : "017",
+                "af96a136-3249-4686-9ab0-c0f7c86fc2d3" : "028",
+                "afa1652d-7afa-43b9-933c-e1d3820ab304" : "024",
+                "bd9f56b0-1bb3-4f93-b681-a93ba7035f66" : "008",
+                "c6ab651b-a2ff-47d8-a6f9-1cc886d23498" : "026",
+                "d84bd295-68b9-4621-9b01-2344a1e0efb5" : "016",
+                "e4a7e1e4-263c-11e9-a80b-52543be04c81" : "023",
+                "e6e752b8-db40-4e6a-8313-9d5758548733" : "019",
+                "f7abedb5-6ae8-44c1-89b4-1980f0a4c1e3" : "029",
+                "fb9bcbf8-67c9-40ee-9f92-e643e796fd72" : "005"
+              }
+            }
+          },
+          "tags" : [
+            "{codec}"
+          ],
+          "thumb" : "{favicon}"
+        }
+      },
+      "name" : "radioRussia",
+      "read" : [
+        {
+          "page" : "https://all.api.radio-browser.info/json/stations/byuuid?uuids=9606d076-0601-11e8-ae97-52543be04c81,9614aa8d-0601-11e8-ae97-52543be04c81,711f2e4e-90b0-4117-86dd-7905f0e1c27e,961acb20-0601-11e8-ae97-52543be04c81,fb9bcbf8-67c9-40ee-9f92-e643e796fd72,756183e3-cc68-4195-b2c7-531a6cbc2f5a,39094c88-fc5d-4628-b5e7-5884b58ba8a5,bd9f56b0-1bb3-4f93-b681-a93ba7035f66,82c68413-fc62-4ce2-97d1-087f89eeb13c,5066b732-444c-4e9b-9bf2-bd0b79a0af06,033fe547-b71c-4ea0-8274-e6522444629c,1b364a9c-f308-49df-be90-51725d264493,922d21a3-6883-4aa7-9278-43fdc58a5814,9643f966-0601-11e8-ae97-52543be04c81,4c6b99d6-4a4f-452d-af3a-3a8bb4b0a155,d84bd295-68b9-4621-9b01-2344a1e0efb5,996ea893-621d-11e9-a622-52543be04c81,16ba795e-2c04-49a2-8fdf-5aa06e877b86,e6e752b8-db40-4e6a-8313-9d5758548733,008647d2-bb5b-4c4e-a552-dcf803313cc8,37909169-8089-4cc9-9914-51e37e0ab068,961e5274-0601-11e8-ae97-52543be04c81,e4a7e1e4-263c-11e9-a80b-52543be04c81,afa1652d-7afa-43b9-933c-e1d3820ab304,63688c44-e90b-11e8-a471-52543be04c81,c6ab651b-a2ff-47d8-a6f9-1cc886d23498,780b212d-189c-45e2-828d-76cc6164ef5f,af96a136-3249-4686-9ab0-c0f7c86fc2d3,f7abedb5-6ae8-44c1-89b4-1980f0a4c1e3"
+        }
+      ]
+    },
+    {
+      "makes" : {
         "tracks" : {
           "title" : "",
           "url" : "{item}"
@@ -290,7 +434,7 @@
       ]
     }
   ],
-  "revision" : "2026-12-30b",
+  "revision" : "2026-12-30c",
   "schemaVersion" : 1,
   "shelf" : {
     "icon" : "star",
@@ -298,5 +442,5 @@
   },
   "url" : "https://www.radio-browser.info",
   "userAgent" : "MediaApp/1.0",
-  "whatsNew" : "Stations on one page, by language or country"
+  "whatsNew" : "Russia's main stations, a short list"
 }
