@@ -1,9 +1,9 @@
-// Radio New: internet radio, the stations of Radio Browser (radio-browser.info), an open directory of some 50,000
+// Radio: internet radio, the stations of Radio Browser (radio-browser.info), an open directory of some 50,000
 // stations, with no sign-in and no key.
 //
 // This file is the source's description, written in Swift. The app downloads it and reads it as it is; it only holds
 // plain values (no functions), so it reads like a list of settings. It also still compiles:
-// `swift run media-source-swift radionew.swift` checks it and makes the same description as JSON.
+// `swift run media-source-swift radio.swift` checks it and makes the same description as JSON.
 //
 // What it shows:
 // - Stations: a country's featured stations (the list at the end of this file), and all the directory's stations,
@@ -15,8 +15,8 @@
 import media_source_dsl
 
 extension MediaSourceDescription {
-  public static let radionew = MediaSourceDescription(
-    "Radio New",
+  public static let radio = MediaSourceDescription(
+    "Radio",
     url: "https://www.radio-browser.info",
     kind: .audio,
     // The directory asks its clients to say who they are.

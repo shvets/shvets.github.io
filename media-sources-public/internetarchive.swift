@@ -1,7 +1,6 @@
-// Internet Archive New: the Internet Archive described here, in Swift, for a while beside the Internet Archive (made
-// from the app's repo). The app downloads this file and reads it as it is: plain values, and a few helpers whose body
-// is one expression (like `archiveSearch(_:sort:)`). It still compiles too:
-// `swift run media-source-swift internetarchivenew.swift` checks it.
+// Internet Archive: this source's description, written in Swift. The app downloads this file and reads it as it is
+// (plain values, and a few helpers whose body is one expression). It also still compiles: `swift run media-source-swift
+// internetarchive.swift` checks it.
 
 import media_source_dsl
 
@@ -14,8 +13,8 @@ import media_source_dsl
 // `/download/{id}/{name}`.
 
 extension MediaSourceDescription {
-  public static let internetarchivenew = MediaSourceDescription(
-    "Internet Archive New", url: "https://archive.org", icon: .url("https://archive.org/apple-touch-icon.png"),
+  public static let internetarchive = MediaSourceDescription(
+    "Internet Archive", url: "https://archive.org", icon: .url("https://archive.org/apple-touch-icon.png"),
     publicArchive: true) {
       MenuEntry("Movies", icon: "film") {
         Choice("Feature Films", list: "videos", icon: "film", ["collection": "feature_films"])

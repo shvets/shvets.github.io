@@ -1,6 +1,6 @@
-// Library of Congress New: the Library of Congress described here, in Swift, for a while beside the Library of
-// Congress (made from the app's repo). The app downloads this file and reads it as it is (plain values only: no
-// functions); it still compiles too: `swift run media-source-swift libraryofcongressnew.swift` checks it.
+// Library of Congress: this source's description, written in Swift. The app downloads this file and reads it as it is
+// (plain values only: no functions). It also still compiles: `swift run media-source-swift libraryofcongress.swift`
+// checks it.
 
 import media_source_dsl
 
@@ -17,8 +17,8 @@ import media_source_dsl
 // Choices' titles short (one word or so): a picker in the phone's bar showing a long one moves into its "…" menu.
 
 extension MediaSourceDescription {
-  public static let libraryofcongressnew = MediaSourceDescription(
-    "Library of Congress New", url: "https://www.loc.gov", icon: .url("https://www.loc.gov/static/images/favicons/apple-touch-icon.png"),
+  public static let libraryofcongress = MediaSourceDescription(
+    "Library of Congress", url: "https://www.loc.gov", icon: .url("https://www.loc.gov/static/images/favicons/apple-touch-icon.png"),
     publicArchive: true) {
       MenuEntry("Films", icon: "film") {
         Choice("Screening Room", list: "films", icon: "film", ["collection": "national-screening-room"])

@@ -1,6 +1,5 @@
-// Podcasts New: Podcasts described here, in Swift, for a while beside the app's own Podcasts (made from the app's
-// repo). The app downloads this file and reads it as it is (plain values only: no functions); it still compiles too:
-// `swift run media-source-swift podcastsnew.swift` checks it.
+// Podcasts: this source's description, written in Swift. The app downloads this file and reads it as it is (plain
+// values only: no functions). It also still compiles: `swift run media-source-swift podcasts.swift` checks it.
 
 import media_source_dsl
 
@@ -18,8 +17,8 @@ import media_source_dsl
 // added in the app (Add Source) and switched to it gets a copy. All data: no steps of its own.
 
 extension MediaSourceDescription {
-  public static let podcastsnew = MediaSourceDescription(
-    "Podcasts New", url: "https://podcasts.apple.com", kind: .audio, type: .podcast,
+  public static let podcasts = MediaSourceDescription(
+    "Podcasts", url: "https://podcasts.apple.com", kind: .audio, type: .podcast,
     icon: .symbol("antenna.radiowaves.left.and.right"),
     revision: "2026-12-31", whatsNew: "All countries' chart",
     shelf: Shelf("My Podcasts", icon: "star"),

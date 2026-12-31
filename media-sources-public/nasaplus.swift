@@ -1,6 +1,5 @@
-// NASA+ New: NASA+ described here, in Swift, for a while beside NASA+ (made from the app's repo). The app
-// downloads this file and reads it as it is (plain values only: no functions); it still compiles too:
-// `swift run media-source-swift nasaplusnew.swift` checks it.
+// NASA+: this source's description, written in Swift. The app downloads this file and reads it as it is (plain values
+// only: no functions). It also still compiles: `swift run media-source-swift nasaplus.swift` checks it.
 
 import media_source_dsl
 
@@ -13,8 +12,8 @@ import media_source_dsl
 // the answer itself ({"body": [...], "headers": {"X-WP-TotalPages": 305}}). Titles and abouts are HTML.
 
 extension MediaSourceDescription {
-  public static let nasaplusnew = MediaSourceDescription(
-    "NASA+ New", url: "https://plus.nasa.gov", kind: .video, icon: .asset("nasaplus-tile"), publicArchive: true) {
+  public static let nasaplus = MediaSourceDescription(
+    "NASA+", url: "https://plus.nasa.gov", kind: .video, icon: .asset("nasaplus-tile"), publicArchive: true) {
       // What's on now and coming: launches, dockings and spacewalks, SpaceX's flights for NASA among them.
       MenuEntry("Live Events", icon: "dot.radiowaves.left.and.right", list: "live")
 

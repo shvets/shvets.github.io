@@ -1,6 +1,5 @@
-// NASA New: NASA described here, in Swift, for a while beside NASA (made from the app's repo). The app
-// downloads this file and reads it as it is (plain values only: no functions); it still compiles too:
-// `swift run media-source-swift nasanew.swift` checks it.
+// NASA: this source's description, written in Swift. The app downloads this file and reads it as it is (plain values
+// only: no functions). It also still compiles: `swift run media-source-swift nasa.swift` checks it.
 
 import media_source_dsl
 
@@ -9,8 +8,8 @@ import media_source_dsl
 // own.
 
 extension MediaSourceDescription {
-  public static let nasanew = MediaSourceDescription(
-    "NASA New", url: "https://images.nasa.gov", kind: .video,
+  public static let nasa = MediaSourceDescription(
+    "NASA", url: "https://images.nasa.gov", kind: .video,
     icon: .url("https://www.nasa.gov/wp-content/plugins/nasa-hds-core-setup/assets/favicons/apple-touch-icon-180x180.png"), publicArchive: true) {
       // The library's videos on a topic, picked at the top of the page.
       MenuEntry("Topics", icon: "sparkles") {

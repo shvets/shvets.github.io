@@ -1,6 +1,6 @@
-// LibriVox New: LibriVox described here, in Swift, for a while beside LibriVox (made from the app's repo). The app
-// downloads this file and reads it as it is: plain values, and a few helpers whose body is one expression. It still
-// compiles too: `swift run media-source-swift librivoxnew.swift` checks it.
+// LibriVox: this source's description, written in Swift. The app downloads this file and reads it as it is (plain
+// values, and a few helpers whose body is one expression). It also still compiles: `swift run media-source-swift
+// librivox.swift` checks it.
 
 import media_source_dsl
 
@@ -10,8 +10,8 @@ import media_source_dsl
 // and by language, and the app's search. A book's chapters are its tracks.
 
 extension MediaSourceDescription {
-  public static let librivoxnew = MediaSourceDescription(
-    "LibriVox New", url: "https://librivox.org", kind: .audio,
+  public static let librivox = MediaSourceDescription(
+    "LibriVox", url: "https://librivox.org", kind: .audio,
     icon: .url("https://archive.org/services/img/librivoxaudio"), publicArchive: true) {
       MenuEntry("Latest", icon: "sparkles", list: "latest")
 
