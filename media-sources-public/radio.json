@@ -183,7 +183,7 @@
 
         ]
       },
-      "name" : "russia",
+      "name" : "featured",
       "opens" : {
         "book" : {
           "tracks" : "radioStream"
@@ -194,57 +194,12 @@
 
         }
       },
-      "path" : "/russia",
+      "path" : "/featured",
       "query" : {
 
       },
       "squarePictures" : true,
-      "step" : "radioRussia",
-      "style" : "logos",
-      "switchesItems" : true
-    },
-    {
-      "alternativeCards" : [
-
-      ],
-      "card" : {
-        "icon" : {
-          "thumbOrInitials" : {
-
-          }
-        },
-        "id" : {
-          "text" : {
-            "_0" : ""
-          }
-        },
-        "items" : "",
-        "name" : {
-          "text" : {
-            "_0" : ""
-          }
-        },
-        "tags" : [
-
-        ]
-      },
-      "name" : "ukraine",
-      "opens" : {
-        "book" : {
-          "tracks" : "radioStream"
-        }
-      },
-      "paging" : {
-        "none" : {
-
-        }
-      },
-      "path" : "/ukraine",
-      "query" : {
-
-      },
-      "squarePictures" : true,
-      "step" : "radioUkraine",
+      "step" : "radioFeatured",
       "style" : "logos",
       "switchesItems" : true
     },
@@ -303,16 +258,8 @@
 
           },
           "icon" : "star",
-          "list" : "russia",
-          "title" : "Russia"
-        },
-        {
-          "arguments" : {
-
-          },
-          "icon" : "star",
-          "list" : "ukraine",
-          "title" : "Ukraine"
+          "list" : "featured",
+          "title" : "Featured"
         },
         {
           "arguments" : {
@@ -324,7 +271,51 @@
         }
       ],
       "icon" : "radio",
-      "title" : "Stations"
+      "title" : "Stations",
+      "variants" : {
+        "choices" : [
+          {
+            "arguments" : {
+              "country" : "RU"
+            },
+            "icon" : "flag",
+            "isDefault" : true,
+            "title" : "Russia"
+          },
+          {
+            "arguments" : {
+              "country" : "UA"
+            },
+            "icon" : "flag",
+            "title" : "Ukraine"
+          },
+          {
+            "arguments" : {
+              "country" : "US"
+            },
+            "icon" : "flag",
+            "title" : "US"
+          },
+          {
+            "arguments" : {
+              "country" : "CA"
+            },
+            "icon" : "flag",
+            "title" : "Canada"
+          },
+          {
+            "arguments" : {
+              "country" : "GB"
+            },
+            "icon" : "flag",
+            "title" : "UK"
+          }
+        ],
+        "lists" : [
+          "featured"
+        ],
+        "title" : "Country"
+      }
     },
     {
       "choices" : [
@@ -398,31 +389,105 @@
               "stationuuid" : {
                 "008647d2-bb5b-4c4e-a552-dcf803313cc8" : "Радио Jazz",
                 "033fe547-b71c-4ea0-8274-e6522444629c" : "Русское Радио",
+                "03e68f6d-1ca3-459f-891a-c55d84711646" : "BBC Radio 3",
+                "0988bac7-46ac-4a26-b674-f0f15d53715f" : "Українське радіо",
+                "11c28f97-0177-47d3-bf88-eb24b492c34f" : "WAMU",
                 "16ba795e-2c04-49a2-8fdf-5aa06e877b86" : "Rock FM",
+                "172d8c95-fecd-40b7-af6f-9cdf4e8829e4" : "Magic",
+                "19621204-3051-48ea-ba58-1de4e02d034f" : "BBC Radio 4",
+                "1b237b6a-9023-44c9-8c53-dfcde1d51dac" : "JAZZ.FM91",
                 "1b364a9c-f308-49df-be90-51725d264493" : "Ретро FM",
+                "1c6dcd6f-88c6-4fd4-8191-078435168e85" : "BBC Radio 6 Music",
+                "1ea69d4e-3c4a-40f6-bcf0-6118562ffe34" : "Classic Radio",
+                "1f900b9a-ea3b-4eac-9505-1df5bef175be" : "Люкс FM",
+                "32209ffa-e04a-4bc9-88c0-356832c9e371" : "WXPN",
+                "32a34345-1f08-4302-be61-14450c32c602" : "TSN 1050",
+                "32da2113-229c-11e9-a80b-52543be04c81" : "Classic FM",
+                "3487079b-91b1-4fb8-b315-c4150e705b7a" : "WBGO",
+                "3606ef8c-cd58-4440-8c47-dbf1e0cacdac" : "BBC Radio 2",
                 "37909169-8089-4cc9-9914-51e37e0ab068" : "Серебряный Дождь",
                 "39094c88-fc5d-4628-b5e7-5884b58ba8a5" : "Звезда",
+                "47aa6e21-7933-4476-9c1d-f23fdb8b9e7a" : "Наше Радіо",
+                "47d8dc09-03d4-4a34-970c-128695ee4c0f" : "Радіо Культура",
+                "4ad5bdc7-01e5-47c9-a1f9-751671b4707e" : "Capital",
                 "4c6b99d6-4a4f-452d-af3a-3a8bb4b0a155" : "Хит FM",
                 "5066b732-444c-4e9b-9bf2-bd0b79a0af06" : "Европа Плюс",
+                "53291f37-699a-11e9-af37-52543be04c81" : "CKUA",
+                "55275efc-1ee2-4a52-9aef-7fb632c7f3e8" : "Радіо Максимум",
+                "56032d64-d678-49e0-bb2b-457a96317dd9" : "KQED",
+                "598c4d0e-6b06-43fb-bff4-717c591213a9" : "BBC World Service",
                 "63688c44-e90b-11e8-a471-52543be04c81" : "Радио Ваня",
+                "691d0dd3-c50a-479e-87b0-d0347f6413fc" : "Greatest Hits Radio",
                 "711f2e4e-90b0-4117-86dd-7905f0e1c27e" : "Вести FM",
+                "7333e47a-a190-11e9-a787-52543be04c81" : "Radio ROKS",
                 "756183e3-cc68-4195-b2c7-531a6cbc2f5a" : "Коммерсантъ FM",
                 "780b212d-189c-45e2-828d-76cc6164ef5f" : "Юмор FM",
+                "7a3745cd-bf32-493d-97b7-dac324354b7c" : "Radio Relax",
+                "7ba4c184-fc2b-11e9-bbf2-52543be04c81" : "NPR",
+                "7c451d62-d147-4cc8-9a9a-08a82d2db488" : "KiSS 92.5",
+                "80e56153-1af2-43eb-8352-424524f804ed" : "Indie88",
                 "82c68413-fc62-4ce2-97d1-087f89eeb13c" : "Орфей",
+                "871d49cd-8d7e-4956-85a5-20e0540512b1" : "Країна FM",
+                "89e485ba-ea69-460a-b112-803e82687d9e" : "ICI Musique",
+                "8dab6197-8529-4ae7-9fa3-01bfa4f8a25a" : "KCRW",
                 "922d21a3-6883-4aa7-9278-43fdc58a5814" : "Авторадио",
+                "942218e4-32f2-4131-8a73-e3432a8cf4d0" : "Absolute Radio",
+                "94f5bf2e-641d-11e8-b15b-52543be04c81" : "Радіо НВ",
+                "95c2beb2-7c97-435c-b2e8-0cafcbae1d37" : "CBC Radio One",
                 "9606d076-0601-11e8-ae97-52543be04c81" : "Радио России",
+                "960a4ad1-0601-11e8-ae97-52543be04c81" : "WWOZ",
+                "9613ed33-0601-11e8-ae97-52543be04c81" : "Q107",
                 "9614aa8d-0601-11e8-ae97-52543be04c81" : "Маяк",
+                "9617a958-0601-11e8-ae97-52543be04c81" : "Radio Paradise",
+                "9617bbd8-0601-11e8-ae97-52543be04c81" : "Radio X",
                 "961acb20-0601-11e8-ae97-52543be04c81" : "Радио Культура",
                 "961e5274-0601-11e8-ae97-52543be04c81" : "Дорожное радио",
+                "9620b36f-0601-11e8-ae97-52543be04c81" : "Newstalk 1010",
+                "96213ce2-0601-11e8-ae97-52543be04c81" : "102.1 The Edge",
+                "96224885-0601-11e8-ae97-52543be04c81" : "Bloomberg Radio",
+                "96332540-0601-11e8-ae97-52543be04c81" : "WBUR",
+                "9639448b-0601-11e8-ae97-52543be04c81" : "Heart",
+                "963ad02f-0601-11e8-ae97-52543be04c81" : "LBC",
                 "9643f966-0601-11e8-ae97-52543be04c81" : "Радио Шансон",
+                "98bb1771-7f29-46ab-a0b9-54a664b10ae0" : "CHFI",
                 "996ea893-621d-11e9-a622-52543be04c81" : "Наше Радио",
+                "9a7a93aa-244a-4a94-8676-c43fc38d0be7" : "The Current",
+                "9f5d0645-ae1e-4e9f-9b2f-91fa63d5b1fa" : "talkSPORT",
+                "a2bd7f10-4831-416a-939c-729be46ec76a" : "WQXR",
+                "a39688fa-2959-4b0c-8bf7-8cf0bc9dd108" : "Lounge FM",
+                "a3a37dbb-823d-49da-88f9-9d22e308c0c1" : "Classical KING FM",
+                "a740cc4c-9563-4fbe-a13f-e7f9e89b7441" : "BBC Radio 1",
+                "a8e597b3-7b13-4ff5-9b7d-d7c000ad9861" : "WFMT",
+                "ab5868c3-aa07-4403-8e63-814b215f5936" : "Радіо Промінь",
+                "ac233e42-27af-4c7a-a067-ed54da3808c7" : "Times Radio",
+                "ac80d266-8184-48bd-b227-4cff08c72886" : "Jazz FM",
                 "af96a136-3249-4686-9ab0-c0f7c86fc2d3" : "Comedy Radio",
                 "afa1652d-7afa-43b9-933c-e1d3820ab304" : "Новое Радио",
+                "b7caee61-7dd5-4b82-8b88-8fb5edf31420" : "DJFM",
+                "bd9c1301-562d-451f-94bf-6a76e3bb898e" : "Kiss FM",
                 "bd9f56b0-1bb3-4f93-b681-a93ba7035f66" : "Радио Мир",
+                "c09b844a-3a77-4a1a-a4b6-2859ccfad399" : "KPCC",
+                "c44104ea-4963-49f1-ad49-f74bc8080763" : "Мелодія FM",
+                "c60cb1ef-b88f-4bbc-a24b-e911a534259f" : "Jazz24",
+                "c624a501-939a-11e9-a605-52543be04c81" : "KUSC",
+                "c67c1183-a504-4ca8-9c33-ab8bb8a49aa0" : "Авторадіо",
                 "c6ab651b-a2ff-47d8-a6f9-1cc886d23498" : "Радио Дача",
+                "c781e30d-aa66-42ff-a83e-07451feaecd1" : "KISS",
+                "cae35448-1285-4f12-b3e0-2f4fdde00002" : "BBC Radio 5 Live",
+                "cf28b06b-dc39-4846-82cf-8c8f7d62bc24" : "CKNW",
+                "d1229ae6-3fa4-4d02-8d83-7b6ab8b6b08e" : "ICI Première",
+                "d4faa904-e82f-41f1-a4a6-a95e7d333fab" : "Power FM",
+                "d8275ce6-a7dd-4d91-9703-55eca0410744" : "CJAD 800",
                 "d84bd295-68b9-4621-9b01-2344a1e0efb5" : "DFM",
+                "dd02972f-8d91-449d-8d64-bd636a4a9ed0" : "KEXP",
+                "e3cebe3a-feaf-4f15-955f-3efbf9b8e6e0" : "CBC Music",
                 "e4a7e1e4-263c-11e9-a80b-52543be04c81" : "Радио 7",
                 "e6e752b8-db40-4e6a-8313-9d5758548733" : "Радио Ultra",
+                "e75c8795-d8e6-456e-a0b2-6f5992966969" : "Хіт FM",
+                "e7d77827-84cb-4090-8afb-840d6eb85ec7" : "Radio Jazz",
+                "eb80d934-0983-4e13-ae40-c49058120b48" : "Радіо Байрактар",
+                "f34ae431-42cd-4ef1-8a24-f4eca8a70cc1" : "WNYC",
+                "f7986bb3-8584-4aae-933b-2d6ccf8369e1" : "Smooth",
                 "f7abedb5-6ae8-44c1-89b4-1980f0a4c1e3" : "Детское радио",
                 "fb9bcbf8-67c9-40ee-9f92-e643e796fd72" : "Business FM"
               }
@@ -434,31 +499,105 @@
               "stationuuid" : {
                 "008647d2-bb5b-4c4e-a552-dcf803313cc8" : "020",
                 "033fe547-b71c-4ea0-8274-e6522444629c" : "011",
+                "03e68f6d-1ca3-459f-891a-c55d84711646" : "003",
+                "0988bac7-46ac-4a26-b674-f0f15d53715f" : "001",
+                "11c28f97-0177-47d3-bf88-eb24b492c34f" : "005",
                 "16ba795e-2c04-49a2-8fdf-5aa06e877b86" : "018",
+                "172d8c95-fecd-40b7-af6f-9cdf4e8829e4" : "016",
+                "19621204-3051-48ea-ba58-1de4e02d034f" : "004",
+                "1b237b6a-9023-44c9-8c53-dfcde1d51dac" : "014",
                 "1b364a9c-f308-49df-be90-51725d264493" : "012",
+                "1c6dcd6f-88c6-4fd4-8191-078435168e85" : "006",
+                "1ea69d4e-3c4a-40f6-bcf0-6118562ffe34" : "020",
+                "1f900b9a-ea3b-4eac-9505-1df5bef175be" : "009",
+                "32209ffa-e04a-4bc9-88c0-356832c9e371" : "011",
+                "32a34345-1f08-4302-be61-14450c32c602" : "008",
+                "32da2113-229c-11e9-a80b-52543be04c81" : "011",
+                "3487079b-91b1-4fb8-b315-c4150e705b7a" : "018",
+                "3606ef8c-cd58-4440-8c47-dbf1e0cacdac" : "002",
                 "37909169-8089-4cc9-9914-51e37e0ab068" : "021",
                 "39094c88-fc5d-4628-b5e7-5884b58ba8a5" : "007",
+                "47aa6e21-7933-4476-9c1d-f23fdb8b9e7a" : "011",
+                "47d8dc09-03d4-4a34-970c-128695ee4c0f" : "003",
+                "4ad5bdc7-01e5-47c9-a1f9-751671b4707e" : "012",
                 "4c6b99d6-4a4f-452d-af3a-3a8bb4b0a155" : "015",
                 "5066b732-444c-4e9b-9bf2-bd0b79a0af06" : "010",
+                "53291f37-699a-11e9-af37-52543be04c81" : "015",
+                "55275efc-1ee2-4a52-9aef-7fb632c7f3e8" : "010",
+                "56032d64-d678-49e0-bb2b-457a96317dd9" : "003",
+                "598c4d0e-6b06-43fb-bff4-717c591213a9" : "007",
                 "63688c44-e90b-11e8-a471-52543be04c81" : "025",
+                "691d0dd3-c50a-479e-87b0-d0347f6413fc" : "019",
                 "711f2e4e-90b0-4117-86dd-7905f0e1c27e" : "003",
+                "7333e47a-a190-11e9-a787-52543be04c81" : "008",
                 "756183e3-cc68-4195-b2c7-531a6cbc2f5a" : "006",
                 "780b212d-189c-45e2-828d-76cc6164ef5f" : "027",
+                "7a3745cd-bf32-493d-97b7-dac324354b7c" : "017",
+                "7ba4c184-fc2b-11e9-bbf2-52543be04c81" : "001",
+                "7c451d62-d147-4cc8-9a9a-08a82d2db488" : "010",
+                "80e56153-1af2-43eb-8352-424524f804ed" : "013",
                 "82c68413-fc62-4ce2-97d1-087f89eeb13c" : "009",
+                "871d49cd-8d7e-4956-85a5-20e0540512b1" : "013",
+                "89e485ba-ea69-460a-b112-803e82687d9e" : "004",
+                "8dab6197-8529-4ae7-9fa3-01bfa4f8a25a" : "009",
                 "922d21a3-6883-4aa7-9278-43fdc58a5814" : "013",
+                "942218e4-32f2-4131-8a73-e3432a8cf4d0" : "014",
+                "94f5bf2e-641d-11e8-b15b-52543be04c81" : "004",
+                "95c2beb2-7c97-435c-b2e8-0cafcbae1d37" : "001",
                 "9606d076-0601-11e8-ae97-52543be04c81" : "001",
+                "960a4ad1-0601-11e8-ae97-52543be04c81" : "019",
+                "9613ed33-0601-11e8-ae97-52543be04c81" : "011",
                 "9614aa8d-0601-11e8-ae97-52543be04c81" : "002",
+                "9617a958-0601-11e8-ae97-52543be04c81" : "012",
+                "9617bbd8-0601-11e8-ae97-52543be04c81" : "018",
                 "961acb20-0601-11e8-ae97-52543be04c81" : "004",
                 "961e5274-0601-11e8-ae97-52543be04c81" : "022",
+                "9620b36f-0601-11e8-ae97-52543be04c81" : "005",
+                "96213ce2-0601-11e8-ae97-52543be04c81" : "012",
+                "96224885-0601-11e8-ae97-52543be04c81" : "007",
+                "96332540-0601-11e8-ae97-52543be04c81" : "004",
+                "9639448b-0601-11e8-ae97-52543be04c81" : "013",
+                "963ad02f-0601-11e8-ae97-52543be04c81" : "008",
                 "9643f966-0601-11e8-ae97-52543be04c81" : "014",
+                "98bb1771-7f29-46ab-a0b9-54a664b10ae0" : "009",
                 "996ea893-621d-11e9-a622-52543be04c81" : "017",
+                "9a7a93aa-244a-4a94-8676-c43fc38d0be7" : "010",
+                "9f5d0645-ae1e-4e9f-9b2f-91fa63d5b1fa" : "010",
+                "a2bd7f10-4831-416a-939c-729be46ec76a" : "013",
+                "a39688fa-2959-4b0c-8bf7-8cf0bc9dd108" : "018",
+                "a3a37dbb-823d-49da-88f9-9d22e308c0c1" : "015",
+                "a740cc4c-9563-4fbe-a13f-e7f9e89b7441" : "001",
+                "a8e597b3-7b13-4ff5-9b7d-d7c000ad9861" : "014",
+                "ab5868c3-aa07-4403-8e63-814b215f5936" : "002",
+                "ac233e42-27af-4c7a-a067-ed54da3808c7" : "009",
+                "ac80d266-8184-48bd-b227-4cff08c72886" : "020",
                 "af96a136-3249-4686-9ab0-c0f7c86fc2d3" : "028",
                 "afa1652d-7afa-43b9-933c-e1d3820ab304" : "024",
+                "b7caee61-7dd5-4b82-8b88-8fb5edf31420" : "016",
+                "bd9c1301-562d-451f-94bf-6a76e3bb898e" : "007",
                 "bd9f56b0-1bb3-4f93-b681-a93ba7035f66" : "008",
+                "c09b844a-3a77-4a1a-a4b6-2859ccfad399" : "006",
+                "c44104ea-4963-49f1-ad49-f74bc8080763" : "012",
+                "c60cb1ef-b88f-4bbc-a24b-e911a534259f" : "017",
+                "c624a501-939a-11e9-a605-52543be04c81" : "016",
+                "c67c1183-a504-4ca8-9c33-ab8bb8a49aa0" : "014",
                 "c6ab651b-a2ff-47d8-a6f9-1cc886d23498" : "026",
+                "c781e30d-aa66-42ff-a83e-07451feaecd1" : "017",
+                "cae35448-1285-4f12-b3e0-2f4fdde00002" : "005",
+                "cf28b06b-dc39-4846-82cf-8c8f7d62bc24" : "007",
+                "d1229ae6-3fa4-4d02-8d83-7b6ab8b6b08e" : "003",
+                "d4faa904-e82f-41f1-a4a6-a95e7d333fab" : "015",
+                "d8275ce6-a7dd-4d91-9703-55eca0410744" : "006",
                 "d84bd295-68b9-4621-9b01-2344a1e0efb5" : "016",
+                "dd02972f-8d91-449d-8d64-bd636a4a9ed0" : "008",
+                "e3cebe3a-feaf-4f15-955f-3efbf9b8e6e0" : "002",
                 "e4a7e1e4-263c-11e9-a80b-52543be04c81" : "023",
                 "e6e752b8-db40-4e6a-8313-9d5758548733" : "019",
+                "e75c8795-d8e6-456e-a0b2-6f5992966969" : "006",
+                "e7d77827-84cb-4090-8afb-840d6eb85ec7" : "019",
+                "eb80d934-0983-4e13-ae40-c49058120b48" : "005",
+                "f34ae431-42cd-4ef1-8a24-f4eca8a70cc1" : "002",
+                "f7986bb3-8584-4aae-933b-2d6ccf8369e1" : "015",
                 "f7abedb5-6ae8-44c1-89b4-1980f0a4c1e3" : "029",
                 "fb9bcbf8-67c9-40ee-9f92-e643e796fd72" : "005"
               }
@@ -470,82 +609,21 @@
           "thumb" : "{favicon}"
         }
       },
-      "name" : "radioRussia",
+      "name" : "radioFeatured",
       "read" : [
         {
-          "page" : "https://all.api.radio-browser.info/json/stations/byuuid?uuids=9606d076-0601-11e8-ae97-52543be04c81,9614aa8d-0601-11e8-ae97-52543be04c81,711f2e4e-90b0-4117-86dd-7905f0e1c27e,961acb20-0601-11e8-ae97-52543be04c81,fb9bcbf8-67c9-40ee-9f92-e643e796fd72,756183e3-cc68-4195-b2c7-531a6cbc2f5a,39094c88-fc5d-4628-b5e7-5884b58ba8a5,bd9f56b0-1bb3-4f93-b681-a93ba7035f66,82c68413-fc62-4ce2-97d1-087f89eeb13c,5066b732-444c-4e9b-9bf2-bd0b79a0af06,033fe547-b71c-4ea0-8274-e6522444629c,1b364a9c-f308-49df-be90-51725d264493,922d21a3-6883-4aa7-9278-43fdc58a5814,9643f966-0601-11e8-ae97-52543be04c81,4c6b99d6-4a4f-452d-af3a-3a8bb4b0a155,d84bd295-68b9-4621-9b01-2344a1e0efb5,996ea893-621d-11e9-a622-52543be04c81,16ba795e-2c04-49a2-8fdf-5aa06e877b86,e6e752b8-db40-4e6a-8313-9d5758548733,008647d2-bb5b-4c4e-a552-dcf803313cc8,37909169-8089-4cc9-9914-51e37e0ab068,961e5274-0601-11e8-ae97-52543be04c81,e4a7e1e4-263c-11e9-a80b-52543be04c81,afa1652d-7afa-43b9-933c-e1d3820ab304,63688c44-e90b-11e8-a471-52543be04c81,c6ab651b-a2ff-47d8-a6f9-1cc886d23498,780b212d-189c-45e2-828d-76cc6164ef5f,af96a136-3249-4686-9ab0-c0f7c86fc2d3,f7abedb5-6ae8-44c1-89b4-1980f0a4c1e3"
-        }
-      ]
-    },
-    {
-      "makes" : {
-        "items" : {
-          "id" : "{url_resolved}",
-          "kind" : "book",
-          "name" : {
-            "text" : "{stationuuid}",
+          "page" : {
+            "text" : "https://all.api.radio-browser.info/json/stations/byuuid?uuids={country}",
             "values" : {
-              "stationuuid" : {
-                "0988bac7-46ac-4a26-b674-f0f15d53715f" : "Українське радіо",
-                "1ea69d4e-3c4a-40f6-bcf0-6118562ffe34" : "Classic Radio",
-                "1f900b9a-ea3b-4eac-9505-1df5bef175be" : "Люкс FM",
-                "47aa6e21-7933-4476-9c1d-f23fdb8b9e7a" : "Наше Радіо",
-                "47d8dc09-03d4-4a34-970c-128695ee4c0f" : "Радіо Культура",
-                "55275efc-1ee2-4a52-9aef-7fb632c7f3e8" : "Радіо Максимум",
-                "7333e47a-a190-11e9-a787-52543be04c81" : "Radio ROKS",
-                "7a3745cd-bf32-493d-97b7-dac324354b7c" : "Radio Relax",
-                "871d49cd-8d7e-4956-85a5-20e0540512b1" : "Країна FM",
-                "94f5bf2e-641d-11e8-b15b-52543be04c81" : "Радіо НВ",
-                "a39688fa-2959-4b0c-8bf7-8cf0bc9dd108" : "Lounge FM",
-                "ab5868c3-aa07-4403-8e63-814b215f5936" : "Радіо Промінь",
-                "b7caee61-7dd5-4b82-8b88-8fb5edf31420" : "DJFM",
-                "bd9c1301-562d-451f-94bf-6a76e3bb898e" : "Kiss FM",
-                "c44104ea-4963-49f1-ad49-f74bc8080763" : "Мелодія FM",
-                "c67c1183-a504-4ca8-9c33-ab8bb8a49aa0" : "Авторадіо",
-                "d4faa904-e82f-41f1-a4a6-a95e7d333fab" : "Power FM",
-                "e75c8795-d8e6-456e-a0b2-6f5992966969" : "Хіт FM",
-                "e7d77827-84cb-4090-8afb-840d6eb85ec7" : "Radio Jazz",
-                "eb80d934-0983-4e13-ae40-c49058120b48" : "Радіо Байрактар"
+              "country" : {
+                "CA" : "95c2beb2-7c97-435c-b2e8-0cafcbae1d37,e3cebe3a-feaf-4f15-955f-3efbf9b8e6e0,d1229ae6-3fa4-4d02-8d83-7b6ab8b6b08e,89e485ba-ea69-460a-b112-803e82687d9e,9620b36f-0601-11e8-ae97-52543be04c81,d8275ce6-a7dd-4d91-9703-55eca0410744,cf28b06b-dc39-4846-82cf-8c8f7d62bc24,32a34345-1f08-4302-be61-14450c32c602,98bb1771-7f29-46ab-a0b9-54a664b10ae0,7c451d62-d147-4cc8-9a9a-08a82d2db488,9613ed33-0601-11e8-ae97-52543be04c81,96213ce2-0601-11e8-ae97-52543be04c81,80e56153-1af2-43eb-8352-424524f804ed,1b237b6a-9023-44c9-8c53-dfcde1d51dac,53291f37-699a-11e9-af37-52543be04c81",
+                "GB" : "a740cc4c-9563-4fbe-a13f-e7f9e89b7441,3606ef8c-cd58-4440-8c47-dbf1e0cacdac,03e68f6d-1ca3-459f-891a-c55d84711646,19621204-3051-48ea-ba58-1de4e02d034f,cae35448-1285-4f12-b3e0-2f4fdde00002,1c6dcd6f-88c6-4fd4-8191-078435168e85,598c4d0e-6b06-43fb-bff4-717c591213a9,963ad02f-0601-11e8-ae97-52543be04c81,ac233e42-27af-4c7a-a067-ed54da3808c7,9f5d0645-ae1e-4e9f-9b2f-91fa63d5b1fa,32da2113-229c-11e9-a80b-52543be04c81,4ad5bdc7-01e5-47c9-a1f9-751671b4707e,9639448b-0601-11e8-ae97-52543be04c81,942218e4-32f2-4131-8a73-e3432a8cf4d0,f7986bb3-8584-4aae-933b-2d6ccf8369e1,172d8c95-fecd-40b7-af6f-9cdf4e8829e4,c781e30d-aa66-42ff-a83e-07451feaecd1,9617bbd8-0601-11e8-ae97-52543be04c81,691d0dd3-c50a-479e-87b0-d0347f6413fc,ac80d266-8184-48bd-b227-4cff08c72886",
+                "RU" : "9606d076-0601-11e8-ae97-52543be04c81,9614aa8d-0601-11e8-ae97-52543be04c81,711f2e4e-90b0-4117-86dd-7905f0e1c27e,961acb20-0601-11e8-ae97-52543be04c81,fb9bcbf8-67c9-40ee-9f92-e643e796fd72,756183e3-cc68-4195-b2c7-531a6cbc2f5a,39094c88-fc5d-4628-b5e7-5884b58ba8a5,bd9f56b0-1bb3-4f93-b681-a93ba7035f66,82c68413-fc62-4ce2-97d1-087f89eeb13c,5066b732-444c-4e9b-9bf2-bd0b79a0af06,033fe547-b71c-4ea0-8274-e6522444629c,1b364a9c-f308-49df-be90-51725d264493,922d21a3-6883-4aa7-9278-43fdc58a5814,9643f966-0601-11e8-ae97-52543be04c81,4c6b99d6-4a4f-452d-af3a-3a8bb4b0a155,d84bd295-68b9-4621-9b01-2344a1e0efb5,996ea893-621d-11e9-a622-52543be04c81,16ba795e-2c04-49a2-8fdf-5aa06e877b86,e6e752b8-db40-4e6a-8313-9d5758548733,008647d2-bb5b-4c4e-a552-dcf803313cc8,37909169-8089-4cc9-9914-51e37e0ab068,961e5274-0601-11e8-ae97-52543be04c81,e4a7e1e4-263c-11e9-a80b-52543be04c81,afa1652d-7afa-43b9-933c-e1d3820ab304,63688c44-e90b-11e8-a471-52543be04c81,c6ab651b-a2ff-47d8-a6f9-1cc886d23498,780b212d-189c-45e2-828d-76cc6164ef5f,af96a136-3249-4686-9ab0-c0f7c86fc2d3,f7abedb5-6ae8-44c1-89b4-1980f0a4c1e3",
+                "UA" : "0988bac7-46ac-4a26-b674-f0f15d53715f,ab5868c3-aa07-4403-8e63-814b215f5936,47d8dc09-03d4-4a34-970c-128695ee4c0f,94f5bf2e-641d-11e8-b15b-52543be04c81,eb80d934-0983-4e13-ae40-c49058120b48,e75c8795-d8e6-456e-a0b2-6f5992966969,bd9c1301-562d-451f-94bf-6a76e3bb898e,7333e47a-a190-11e9-a787-52543be04c81,1f900b9a-ea3b-4eac-9505-1df5bef175be,55275efc-1ee2-4a52-9aef-7fb632c7f3e8,47aa6e21-7933-4476-9c1d-f23fdb8b9e7a,c44104ea-4963-49f1-ad49-f74bc8080763,871d49cd-8d7e-4956-85a5-20e0540512b1,c67c1183-a504-4ca8-9c33-ab8bb8a49aa0,d4faa904-e82f-41f1-a4a6-a95e7d333fab,b7caee61-7dd5-4b82-8b88-8fb5edf31420,7a3745cd-bf32-493d-97b7-dac324354b7c,a39688fa-2959-4b0c-8bf7-8cf0bc9dd108,e7d77827-84cb-4090-8afb-840d6eb85ec7,1ea69d4e-3c4a-40f6-bcf0-6118562ffe34",
+                "US" : "7ba4c184-fc2b-11e9-bbf2-52543be04c81,f34ae431-42cd-4ef1-8a24-f4eca8a70cc1,56032d64-d678-49e0-bb2b-457a96317dd9,96332540-0601-11e8-ae97-52543be04c81,11c28f97-0177-47d3-bf88-eb24b492c34f,c09b844a-3a77-4a1a-a4b6-2859ccfad399,96224885-0601-11e8-ae97-52543be04c81,dd02972f-8d91-449d-8d64-bd636a4a9ed0,8dab6197-8529-4ae7-9fa3-01bfa4f8a25a,9a7a93aa-244a-4a94-8676-c43fc38d0be7,32209ffa-e04a-4bc9-88c0-356832c9e371,9617a958-0601-11e8-ae97-52543be04c81,a2bd7f10-4831-416a-939c-729be46ec76a,a8e597b3-7b13-4ff5-9b7d-d7c000ad9861,a3a37dbb-823d-49da-88f9-9d22e308c0c1,c624a501-939a-11e9-a605-52543be04c81,c60cb1ef-b88f-4bbc-a24b-e911a534259f,3487079b-91b1-4fb8-b315-c4150e705b7a,960a4ad1-0601-11e8-ae97-52543be04c81"
               }
             }
-          },
-          "order" : {
-            "text" : "{stationuuid}",
-            "values" : {
-              "stationuuid" : {
-                "0988bac7-46ac-4a26-b674-f0f15d53715f" : "001",
-                "1ea69d4e-3c4a-40f6-bcf0-6118562ffe34" : "020",
-                "1f900b9a-ea3b-4eac-9505-1df5bef175be" : "009",
-                "47aa6e21-7933-4476-9c1d-f23fdb8b9e7a" : "011",
-                "47d8dc09-03d4-4a34-970c-128695ee4c0f" : "003",
-                "55275efc-1ee2-4a52-9aef-7fb632c7f3e8" : "010",
-                "7333e47a-a190-11e9-a787-52543be04c81" : "008",
-                "7a3745cd-bf32-493d-97b7-dac324354b7c" : "017",
-                "871d49cd-8d7e-4956-85a5-20e0540512b1" : "013",
-                "94f5bf2e-641d-11e8-b15b-52543be04c81" : "004",
-                "a39688fa-2959-4b0c-8bf7-8cf0bc9dd108" : "018",
-                "ab5868c3-aa07-4403-8e63-814b215f5936" : "002",
-                "b7caee61-7dd5-4b82-8b88-8fb5edf31420" : "016",
-                "bd9c1301-562d-451f-94bf-6a76e3bb898e" : "007",
-                "c44104ea-4963-49f1-ad49-f74bc8080763" : "012",
-                "c67c1183-a504-4ca8-9c33-ab8bb8a49aa0" : "014",
-                "d4faa904-e82f-41f1-a4a6-a95e7d333fab" : "015",
-                "e75c8795-d8e6-456e-a0b2-6f5992966969" : "006",
-                "e7d77827-84cb-4090-8afb-840d6eb85ec7" : "019",
-                "eb80d934-0983-4e13-ae40-c49058120b48" : "005"
-              }
-            }
-          },
-          "tags" : [
-            "{codec}"
-          ],
-          "thumb" : "{favicon}"
-        }
-      },
-      "name" : "radioUkraine",
-      "read" : [
-        {
-          "page" : "https://all.api.radio-browser.info/json/stations/byuuid?uuids=0988bac7-46ac-4a26-b674-f0f15d53715f,ab5868c3-aa07-4403-8e63-814b215f5936,47d8dc09-03d4-4a34-970c-128695ee4c0f,94f5bf2e-641d-11e8-b15b-52543be04c81,eb80d934-0983-4e13-ae40-c49058120b48,e75c8795-d8e6-456e-a0b2-6f5992966969,bd9c1301-562d-451f-94bf-6a76e3bb898e,7333e47a-a190-11e9-a787-52543be04c81,1f900b9a-ea3b-4eac-9505-1df5bef175be,55275efc-1ee2-4a52-9aef-7fb632c7f3e8,47aa6e21-7933-4476-9c1d-f23fdb8b9e7a,c44104ea-4963-49f1-ad49-f74bc8080763,871d49cd-8d7e-4956-85a5-20e0540512b1,c67c1183-a504-4ca8-9c33-ab8bb8a49aa0,d4faa904-e82f-41f1-a4a6-a95e7d333fab,b7caee61-7dd5-4b82-8b88-8fb5edf31420,7a3745cd-bf32-493d-97b7-dac324354b7c,a39688fa-2959-4b0c-8bf7-8cf0bc9dd108,e7d77827-84cb-4090-8afb-840d6eb85ec7,1ea69d4e-3c4a-40f6-bcf0-6118562ffe34"
+          }
         }
       ]
     },
@@ -562,7 +640,7 @@
       ]
     }
   ],
-  "revision" : "2026-12-30d",
+  "revision" : "2026-12-31",
   "schemaVersion" : 1,
   "shelf" : {
     "icon" : "star",
@@ -570,5 +648,5 @@
   },
   "url" : "https://www.radio-browser.info",
   "userAgent" : "MediaApp/1.0",
-  "whatsNew" : "Russia's and Ukraine's main stations; swipe between stations in the player"
+  "whatsNew" : "Featured stations of Russia, Ukraine, the US, Canada and the UK"
 }
