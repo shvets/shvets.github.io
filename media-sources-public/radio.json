@@ -333,6 +333,7 @@
   ],
   "name" : "Radio",
   "protection" : "none",
+  "publicArchive" : true,
   "recipes" : [
     {
       "makes" : {
@@ -640,7 +641,7 @@
       ]
     }
   ],
-  "revision" : "2026-12-31",
+  "revision" : "2026-12-31b",
   "schemaVersion" : 1,
   "shelf" : {
     "icon" : "star",
