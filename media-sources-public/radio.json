@@ -155,7 +155,8 @@
       },
       "squarePictures" : true,
       "step" : "radioStations",
-      "style" : "tiles"
+      "style" : "logos",
+      "switchesItems" : true
     },
     {
       "alternativeCards" : [
@@ -199,7 +200,53 @@
       },
       "squarePictures" : true,
       "step" : "radioRussia",
-      "style" : "tiles"
+      "style" : "logos",
+      "switchesItems" : true
+    },
+    {
+      "alternativeCards" : [
+
+      ],
+      "card" : {
+        "icon" : {
+          "thumbOrInitials" : {
+
+          }
+        },
+        "id" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "items" : "",
+        "name" : {
+          "text" : {
+            "_0" : ""
+          }
+        },
+        "tags" : [
+
+        ]
+      },
+      "name" : "ukraine",
+      "opens" : {
+        "book" : {
+          "tracks" : "radioStream"
+        }
+      },
+      "paging" : {
+        "none" : {
+
+        }
+      },
+      "path" : "/ukraine",
+      "query" : {
+
+      },
+      "squarePictures" : true,
+      "step" : "radioUkraine",
+      "style" : "logos",
+      "switchesItems" : true
     },
     {
       "alternativeCards" : [
@@ -243,7 +290,8 @@
       },
       "squarePictures" : true,
       "step" : "radioSearch",
-      "style" : "tiles"
+      "style" : "logos",
+      "switchesItems" : true
     }
   ],
   "menu" : [
@@ -257,6 +305,14 @@
           "icon" : "star",
           "list" : "russia",
           "title" : "Russia"
+        },
+        {
+          "arguments" : {
+
+          },
+          "icon" : "star",
+          "list" : "ukraine",
+          "title" : "Ukraine"
         },
         {
           "arguments" : {
@@ -423,6 +479,78 @@
     },
     {
       "makes" : {
+        "items" : {
+          "id" : "{url_resolved}",
+          "kind" : "book",
+          "name" : {
+            "text" : "{stationuuid}",
+            "values" : {
+              "stationuuid" : {
+                "0988bac7-46ac-4a26-b674-f0f15d53715f" : "Українське радіо",
+                "1ea69d4e-3c4a-40f6-bcf0-6118562ffe34" : "Classic Radio",
+                "1f900b9a-ea3b-4eac-9505-1df5bef175be" : "Люкс FM",
+                "47aa6e21-7933-4476-9c1d-f23fdb8b9e7a" : "Наше Радіо",
+                "47d8dc09-03d4-4a34-970c-128695ee4c0f" : "Радіо Культура",
+                "55275efc-1ee2-4a52-9aef-7fb632c7f3e8" : "Радіо Максимум",
+                "7333e47a-a190-11e9-a787-52543be04c81" : "Radio ROKS",
+                "7a3745cd-bf32-493d-97b7-dac324354b7c" : "Radio Relax",
+                "871d49cd-8d7e-4956-85a5-20e0540512b1" : "Країна FM",
+                "94f5bf2e-641d-11e8-b15b-52543be04c81" : "Радіо НВ",
+                "a39688fa-2959-4b0c-8bf7-8cf0bc9dd108" : "Lounge FM",
+                "ab5868c3-aa07-4403-8e63-814b215f5936" : "Радіо Промінь",
+                "b7caee61-7dd5-4b82-8b88-8fb5edf31420" : "DJFM",
+                "bd9c1301-562d-451f-94bf-6a76e3bb898e" : "Kiss FM",
+                "c44104ea-4963-49f1-ad49-f74bc8080763" : "Мелодія FM",
+                "c67c1183-a504-4ca8-9c33-ab8bb8a49aa0" : "Авторадіо",
+                "d4faa904-e82f-41f1-a4a6-a95e7d333fab" : "Power FM",
+                "e75c8795-d8e6-456e-a0b2-6f5992966969" : "Хіт FM",
+                "e7d77827-84cb-4090-8afb-840d6eb85ec7" : "Radio Jazz",
+                "eb80d934-0983-4e13-ae40-c49058120b48" : "Радіо Байрактар"
+              }
+            }
+          },
+          "order" : {
+            "text" : "{stationuuid}",
+            "values" : {
+              "stationuuid" : {
+                "0988bac7-46ac-4a26-b674-f0f15d53715f" : "001",
+                "1ea69d4e-3c4a-40f6-bcf0-6118562ffe34" : "020",
+                "1f900b9a-ea3b-4eac-9505-1df5bef175be" : "009",
+                "47aa6e21-7933-4476-9c1d-f23fdb8b9e7a" : "011",
+                "47d8dc09-03d4-4a34-970c-128695ee4c0f" : "003",
+                "55275efc-1ee2-4a52-9aef-7fb632c7f3e8" : "010",
+                "7333e47a-a190-11e9-a787-52543be04c81" : "008",
+                "7a3745cd-bf32-493d-97b7-dac324354b7c" : "017",
+                "871d49cd-8d7e-4956-85a5-20e0540512b1" : "013",
+                "94f5bf2e-641d-11e8-b15b-52543be04c81" : "004",
+                "a39688fa-2959-4b0c-8bf7-8cf0bc9dd108" : "018",
+                "ab5868c3-aa07-4403-8e63-814b215f5936" : "002",
+                "b7caee61-7dd5-4b82-8b88-8fb5edf31420" : "016",
+                "bd9c1301-562d-451f-94bf-6a76e3bb898e" : "007",
+                "c44104ea-4963-49f1-ad49-f74bc8080763" : "012",
+                "c67c1183-a504-4ca8-9c33-ab8bb8a49aa0" : "014",
+                "d4faa904-e82f-41f1-a4a6-a95e7d333fab" : "015",
+                "e75c8795-d8e6-456e-a0b2-6f5992966969" : "006",
+                "e7d77827-84cb-4090-8afb-840d6eb85ec7" : "019",
+                "eb80d934-0983-4e13-ae40-c49058120b48" : "005"
+              }
+            }
+          },
+          "tags" : [
+            "{codec}"
+          ],
+          "thumb" : "{favicon}"
+        }
+      },
+      "name" : "radioUkraine",
+      "read" : [
+        {
+          "page" : "https://all.api.radio-browser.info/json/stations/byuuid?uuids=0988bac7-46ac-4a26-b674-f0f15d53715f,ab5868c3-aa07-4403-8e63-814b215f5936,47d8dc09-03d4-4a34-970c-128695ee4c0f,94f5bf2e-641d-11e8-b15b-52543be04c81,eb80d934-0983-4e13-ae40-c49058120b48,e75c8795-d8e6-456e-a0b2-6f5992966969,bd9c1301-562d-451f-94bf-6a76e3bb898e,7333e47a-a190-11e9-a787-52543be04c81,1f900b9a-ea3b-4eac-9505-1df5bef175be,55275efc-1ee2-4a52-9aef-7fb632c7f3e8,47aa6e21-7933-4476-9c1d-f23fdb8b9e7a,c44104ea-4963-49f1-ad49-f74bc8080763,871d49cd-8d7e-4956-85a5-20e0540512b1,c67c1183-a504-4ca8-9c33-ab8bb8a49aa0,d4faa904-e82f-41f1-a4a6-a95e7d333fab,b7caee61-7dd5-4b82-8b88-8fb5edf31420,7a3745cd-bf32-493d-97b7-dac324354b7c,a39688fa-2959-4b0c-8bf7-8cf0bc9dd108,e7d77827-84cb-4090-8afb-840d6eb85ec7,1ea69d4e-3c4a-40f6-bcf0-6118562ffe34"
+        }
+      ]
+    },
+    {
+      "makes" : {
         "tracks" : {
           "title" : "",
           "url" : "{item}"
@@ -434,7 +562,7 @@
       ]
     }
   ],
-  "revision" : "2026-12-30c",
+  "revision" : "2026-12-30d",
   "schemaVersion" : 1,
   "shelf" : {
     "icon" : "star",
@@ -442,5 +570,5 @@
   },
   "url" : "https://www.radio-browser.info",
   "userAgent" : "MediaApp/1.0",
-  "whatsNew" : "Russia's main stations, a short list"
+  "whatsNew" : "Russia's and Ukraine's main stations; swipe between stations in the player"
 }
